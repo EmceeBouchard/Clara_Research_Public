@@ -1,0 +1,255 @@
+{
+  "levels": {
+    "S1": {
+      "tau": 0.215,
+      "reasoning_rate": 0.32,
+      "n_pairs": 9999,
+      "mi": {
+        "within_wf": 0.1864,
+        "within_rz": 0.105,
+        "cross_wf_rz": 0.0779,
+        "cross_rz_wf": 0.0665,
+        "total_cross": 0.1443
+      },
+      "chi2": {
+        "H_a_wf_rz": 1178.2,
+        "H_b_rz_wf": 1015.7,
+        "within_wf": 3378.7,
+        "within_rz": 2235.1
+      },
+      "V": {
+        "H_a_wf_rz": 0.103,
+        "H_b_rz_wf": 0.096,
+        "within_wf": 0.168,
+        "within_rz": 0.143
+      },
+      "mi_lift": 0.125,
+      "mi_null_mean": 0.0194,
+      "mi_perm_z": 73.8,
+      "mi_perm_p": 0.001,
+      "none_excluded": {
+        "H_a_wf_rz": {
+          "chi2": 773.3,
+          "V": 0.155,
+          "n": 3211
+        },
+        "H_b_rz_wf": {
+          "chi2": 737.5,
+          "V": 0.151,
+          "n": 3236
+        }
+      }
+    },
+    "S2": {
+      "tau": 0.2,
+      "reasoning_rate": 0.373,
+      "n_pairs": 9999,
+      "mi": {
+        "within_wf": 0.1864,
+        "within_rz": 0.1168,
+        "cross_wf_rz": 0.0819,
+        "cross_rz_wf": 0.0721,
+        "total_cross": 0.154
+      },
+      "chi2": {
+        "H_a_wf_rz": 1253.7,
+        "H_b_rz_wf": 1098.8,
+        "within_wf": 3378.7,
+        "within_rz": 2390.8
+      },
+      "V": {
+        "H_a_wf_rz": 0.107,
+        "H_b_rz_wf": 0.1,
+        "within_wf": 0.168,
+        "within_rz": 0.147
+      },
+      "mi_lift": 0.1347,
+      "mi_null_mean": 0.0193,
+      "mi_perm_z": 80.3,
+      "mi_perm_p": 0.001,
+      "none_excluded": {
+        "H_a_wf_rz": {
+          "chi2": 823.1,
+          "V": 0.148,
+          "n": 3751
+        },
+        "H_b_rz_wf": {
+          "chi2": 811.6,
+          "V": 0.147,
+          "n": 3762
+        }
+      }
+    },
+    "S3": {
+      "tau": 0.195,
+      "reasoning_rate": 0.393,
+      "n_pairs": 9999,
+      "mi": {
+        "within_wf": 0.1864,
+        "within_rz": 0.1161,
+        "cross_wf_rz": 0.0821,
+        "cross_rz_wf": 0.0741,
+        "total_cross": 0.1561
+      },
+      "chi2": {
+        "H_a_wf_rz": 1252.0,
+        "H_b_rz_wf": 1128.7,
+        "within_wf": 3378.7,
+        "within_rz": 2345.1
+      },
+      "V": {
+        "H_a_wf_rz": 0.107,
+        "H_b_rz_wf": 0.101,
+        "within_wf": 0.168,
+        "within_rz": 0.146
+      },
+      "mi_lift": 0.1368,
+      "mi_null_mean": 0.0193,
+      "mi_perm_z": 81.9,
+      "mi_perm_p": 0.001,
+      "none_excluded": {
+        "H_a_wf_rz": {
+          "chi2": 826.2,
+          "V": 0.145,
+          "n": 3953
+        },
+        "H_b_rz_wf": {
+          "chi2": 842.1,
+          "V": 0.146,
+          "n": 3965
+        }
+      }
+    },
+    "S4": {
+      "tau": 0.205,
+      "reasoning_rate": 0.353,
+      "n_pairs": 9999,
+      "mi": {
+        "within_wf": 0.1864,
+        "within_rz": 0.1157,
+        "cross_wf_rz": 0.0793,
+        "cross_rz_wf": 0.0694,
+        "total_cross": 0.1487
+      },
+      "chi2": {
+        "H_a_wf_rz": 1208.3,
+        "H_b_rz_wf": 1060.0,
+        "within_wf": 3378.7,
+        "within_rz": 2389.7
+      },
+      "V": {
+        "H_a_wf_rz": 0.105,
+        "H_b_rz_wf": 0.098,
+        "within_wf": 0.168,
+        "within_rz": 0.147
+      },
+      "mi_lift": 0.1294,
+      "mi_null_mean": 0.0193,
+      "mi_perm_z": 77.8,
+      "mi_perm_p": 0.001,
+      "none_excluded": {
+        "H_a_wf_rz": {
+          "chi2": 798.2,
+          "V": 0.15,
+          "n": 3556
+        },
+        "H_b_rz_wf": {
+          "chi2": 782.8,
+          "V": 0.148,
+          "n": 3568
+        }
+      }
+    }
+  },
+  "tau_selection": {
+    "S1": {
+      "tau": 0.215,
+      "f1": 0.727,
+      "bal_acc": 0.654,
+      "balanced_n": 26,
+      "reasoning_anchors": 13,
+      "none_anchors": 95
+    },
+    "S2": {
+      "tau": 0.2,
+      "f1": 0.738,
+      "bal_acc": 0.693,
+      "balanced_n": 88,
+      "reasoning_anchors": 44,
+      "none_anchors": 54
+    },
+    "S3": {
+      "tau": 0.195,
+      "f1": 0.776,
+      "bal_acc": 0.736,
+      "balanced_n": 72,
+      "reasoning_anchors": 36,
+      "none_anchors": 45
+    },
+    "S4": {
+      "tau": 0.205,
+      "f1": 0.759,
+      "bal_acc": 0.725,
+      "balanced_n": 102,
+      "reasoning_anchors": 51,
+      "none_anchors": 57
+    }
+  },
+  "selected_level": "S3",
+  "selection_metric": "highest cross-facet MI lift over own permutation null (RNG=42, 1000x)",
+  "selection_ranking": [
+    {
+      "level": "S3",
+      "mi_lift": 0.1368,
+      "z": 81.9
+    },
+    {
+      "level": "S2",
+      "mi_lift": 0.1347,
+      "z": 80.3
+    },
+    {
+      "level": "S4",
+      "mi_lift": 0.1294,
+      "z": 77.8
+    },
+    {
+      "level": "S1",
+      "mi_lift": 0.125,
+      "z": 73.8
+    }
+  ],
+  "dev_prediction_for_holdout": {
+    "level": "S3",
+    "tau": 0.195,
+    "expected_reasoning_rate": 0.393,
+    "expected_total_cross_MI": 0.1561,
+    "expected_mi_lift": 0.1368,
+    "expected_H_a_V": 0.107,
+    "expected_H_b_V": 0.101
+  },
+  "pr50_comparison": {
+    "pr50_tau": 0.335,
+    "pr50_reasoning_rate": 0.063,
+    "note": "balanced-F1 tau (~0.20) is far below PR#50's agreement-max tau (0.335), lifting reasoning rate to 32-39%; this is the pre-registered de-biasing effect"
+  },
+  "caveats": [
+    "S1 balanced anchor set is only 26 (13+13), below the >=30 target: the 2.0M per-frame LLM token ceiling halted further anchor labeling. S1's tau/F1 is the least reliable point; reported with this caveat co-equal.",
+    "The classifier realizes all four strictness LEVELS through a single reasoning-prototype set differing only by tau. The gold DEFINITIONS separate cleanly (S1 anchor reasoning-rate 12% -> S4 47%), but F1-optimal tau is near-flat (0.195-0.215), so the dev labelings are similar across levels. The dose-response in cross-facet MI is real but shallow (lift 0.125-0.137). Prototype-per-level would separate them more; not done here because the registry froze the single-prototype-set operationalization before results.",
+    "NESTING VIOLATION at S4: realized tau_S4=0.205 > tau_S3=0.195 breaks the registry's tau_S1>=...>=tau_S4 nesting premise; the S4 turn-set is not a superset of S3. Cause: independent per-level F1 selection on small anchor sets with flat F1 near optimum. Does not affect the S3 selection; the S4 'dip' must be read as tau-noise-displaced, not a substantive loosening effect."
+  ],
+  "nesting_check": {
+    "registry_requires": "tau_S1 >= tau_S2 >= tau_S3 >= tau_S4 (single amax-threshold realization of nested levels)",
+    "realized_tau": {
+      "S1": 0.215,
+      "S2": 0.2,
+      "S3": 0.195,
+      "S4": 0.205
+    },
+    "violated_at": "S4 (tau_S4=0.205 > tau_S3=0.195): S4 turn-set is NOT a superset of S3",
+    "symptom": "reasoning rate S3 39.3% > S4 35.3%; MI dip at S4",
+    "cause": "per-level independent F1 selection on small balanced anchor sets; F1 flat near optimum; ~0.010 tau reorder within grid noise",
+    "impact_on_selection": "none \u2014 selected level S3 has highest MI lift and is correctly ordered vs S1/S2; only makes the S4 point uninterpretable as a substantive loosening effect",
+    "action": "registry frozen and unedited; violation disclosed in README caveat 3 and PR body"
+  }
+}

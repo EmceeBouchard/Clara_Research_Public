@@ -1,0 +1,21 @@
+{
+  "data": "openai_ts+claude (timestamped, +255 recovered convs)",
+  "n_transitions": 9620,
+  "n_multiturn": 843,
+  "chi2": 3189.66,
+  "dof": 144,
+  "p": 0.0,
+  "cramers_v": 0.166,
+  "perm_p": 0.0004997501249375312,
+  "perm_z": 177.7,
+  "self_transition_rate": 0.224,
+  "offdiag_chi2": 1372.11,
+  "verdict": "GO",
+  "vs_pr48": {
+    "pr48_chi2": 3335,
+    "pr48_v": 0.173,
+    "pr48_transitions": 9330,
+    "pr48_self": 0.231,
+    "shape_corr_r": 0.985
+  }
+}

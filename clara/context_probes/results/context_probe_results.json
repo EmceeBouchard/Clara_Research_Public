@@ -1,0 +1,104 @@
+{
+  "kv_only": {
+    "0": {
+      "n": 60,
+      "grounding_rate": 0.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "1": {
+      "n": 60,
+      "grounding_rate": 0.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "3": {
+      "n": 60,
+      "grounding_rate": 0.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "6": {
+      "n": 60,
+      "grounding_rate": 0.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    }
+  },
+  "rag_query_grounded": {
+    "0": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 0.9333,
+      "naive_accuracy": 0.9333
+    },
+    "1": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 0.9667,
+      "naive_accuracy": 0.9667
+    },
+    "3": {
+      "n": 60,
+      "grounding_rate": 0.9,
+      "grounded_but_not_attended_rate": 0.2,
+      "attended_rate": 0.7,
+      "synthesis_accuracy_given_grounded": 0.7407,
+      "naive_accuracy": 0.6667
+    },
+    "6": {
+      "n": 60,
+      "grounding_rate": 0.6,
+      "grounded_but_not_attended_rate": 0.1833,
+      "attended_rate": 0.4167,
+      "synthesis_accuracy_given_grounded": 0.6667,
+      "naive_accuracy": 0.4
+    }
+  },
+  "nextlat_linear": {
+    "0": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 0.95,
+      "naive_accuracy": 0.95
+    },
+    "1": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 0.9333,
+      "naive_accuracy": 0.9333
+    },
+    "3": {
+      "n": 60,
+      "grounding_rate": 0.9,
+      "grounded_but_not_attended_rate": 0.25,
+      "attended_rate": 0.65,
+      "synthesis_accuracy_given_grounded": 0.7222,
+      "naive_accuracy": 0.65
+    },
+    "6": {
+      "n": 60,
+      "grounding_rate": 0.2667,
+      "grounded_but_not_attended_rate": 0.2,
+      "attended_rate": 0.0667,
+      "synthesis_accuracy_given_grounded": 0.25,
+      "naive_accuracy": 0.0667
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "query_rag_session_aware": {
+    "0": {
+      "n": 72,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "1": {
+      "n": 72,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "3": {
+      "n": 72,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0417,
+      "attended_rate": 0.9583,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "6": {
+      "n": 72,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0833,
+      "attended_rate": 0.9167,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    }
+  }
+}

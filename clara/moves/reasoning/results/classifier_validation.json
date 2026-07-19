@@ -1,0 +1,7 @@
+{
+  "gold_anchor_top1_agreement": 0.306,
+  "gold_anchor_top2_agreement": 0.361,
+  "n_gold_anchors": 36,
+  "free_label_top1_agreement": 0.5,
+  "n_free_label_eval": 14
+}

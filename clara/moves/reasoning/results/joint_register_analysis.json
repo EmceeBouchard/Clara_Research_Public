@@ -1,0 +1,56 @@
+{
+  "overlap_window": {
+    "start": "2025-10-31",
+    "end": "2026-06-03",
+    "days": 215
+  },
+  "data_available": {
+    "workflow_dated_turns_claude": 4066,
+    "reasoning_dated_units": 622,
+    "weeks_both_registers_active": 20,
+    "openai_excluded_reason": "no timestamps in source \u2014 cannot date-align",
+    "note_counts": "20 calendar weeks have BOTH registers active; the H_a workflow->reasoning lead-lag test yields 21 consecutive-week pairs (pairs draw from all active weeks with <=14d adjacency, so pair count differs from both-active-week count)."
+  },
+  "fine_grained_verdict": "UNDERPOWERED",
+  "fine_grained_detail": {
+    "H_a_wf_to_rz": {
+      "pairs": 21,
+      "cells": 143,
+      "pairs_per_cell": 0.147
+    },
+    "H_b_rz_to_wf": {
+      "pairs": 19,
+      "cells": 143,
+      "pairs_per_cell": 0.133
+    },
+    "note": "13x11 (or 11x13) weekly lead-lag over ~20 week-pairs is hopelessly underpowered; not tested at full resolution."
+  },
+  "coarsened_test": {
+    "resolution": "3x3 super-classes (workflow: OPERATE/INQUIRE/EXPRESS; reasoning: CONSTRUCT/CRITIQUE/REVISE)",
+    "H_a_workflow_predicts_reasoning": {
+      "chi2": 7.45,
+      "p": 0.114,
+      "perm_p": 0.1158,
+      "cramers_v": 0.421,
+      "n_pairs": 21,
+      "verdict": "SUGGESTIVE, NOT SIGNIFICANT"
+    },
+    "H_b_reasoning_predicts_workflow": {
+      "chi2": 2.06,
+      "p": 0.725,
+      "perm_p": 0.844,
+      "cramers_v": 0.233,
+      "n_pairs": 19,
+      "verdict": "NO SIGNAL"
+    },
+    "H_c_cross_vs_within": {
+      "cross_wf_to_rz_V": 0.421,
+      "cross_rz_to_wf_V": 0.233,
+      "within_wf_V": 0.321,
+      "within_rz_V": 0.437,
+      "verdict": "Cross-register signal (wf->rz V=0.42) is comparable to within-register (wf->wf V=0.32, rz->rz V=0.44); it does NOT exceed either at significance. No support for 'cross > either alone' \u2014 all p>0.05."
+    }
+  },
+  "directional_finding": "The only above-chance-magnitude cross-register effect is WORKFLOW(t) -> REASONING(t+1) (V=0.42) \u2014 consistent with working sessions feeding later consolidation \u2014 but at 21 week-pairs it is not significant (perm p=0.12). The reverse (reasoning->workflow) is null (V=0.23, p=0.84).",
+  "what_would_fix_it": "The fine-grained 13x11 test needs ~1 pair per populated cell. wf->rz already populates 17 of 143 cells with 21 pairs, so the binding constraint is not week-count but STATE DIVERSITY per week and the OpenAI timestamp gap. Two concrete fixes: (1) recover/parse OpenAI conversation timestamps (would ~2.7x the dated workflow turns and fill the pre-2025-10 window where reasoning packets are absent); (2) date more reasoning material \u2014 only 19 transfer-packet sections and 603 old-packet units carry dates, and reasoning documents cluster in 2025-11..2026-01. Denser reasoning timestamps + OpenAI dates would lift week-pairs from ~20 to ~100+, powering the full-resolution cross-register test."
+}

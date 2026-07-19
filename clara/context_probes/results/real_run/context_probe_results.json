@@ -1,0 +1,70 @@
+{
+  "rag_live": {
+    "0": {
+      "n": 60,
+      "grounding_rate": 0.2333,
+      "grounded_but_not_attended_rate": 0.2333,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "1": {
+      "n": 60,
+      "grounding_rate": 0.1333,
+      "grounded_but_not_attended_rate": 0.1333,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    },
+    "3": {
+      "n": 60,
+      "grounding_rate": 0.1833,
+      "grounded_but_not_attended_rate": 0.1333,
+      "attended_rate": 0.05,
+      "synthesis_accuracy_given_grounded": 0.2727,
+      "naive_accuracy": 0.05
+    },
+    "6": {
+      "n": 60,
+      "grounding_rate": 0.1667,
+      "grounded_but_not_attended_rate": 0.1667,
+      "attended_rate": 0.0,
+      "synthesis_accuracy_given_grounded": 0.0,
+      "naive_accuracy": 0.0
+    }
+  },
+  "rag_session": {
+    "0": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0,
+      "attended_rate": 1.0,
+      "synthesis_accuracy_given_grounded": 1.0,
+      "naive_accuracy": 1.0
+    },
+    "1": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0833,
+      "attended_rate": 0.9167,
+      "synthesis_accuracy_given_grounded": 0.9167,
+      "naive_accuracy": 0.9167
+    },
+    "3": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0667,
+      "attended_rate": 0.9333,
+      "synthesis_accuracy_given_grounded": 0.9333,
+      "naive_accuracy": 0.9333
+    },
+    "6": {
+      "n": 60,
+      "grounding_rate": 1.0,
+      "grounded_but_not_attended_rate": 0.0833,
+      "attended_rate": 0.9167,
+      "synthesis_accuracy_given_grounded": 0.9167,
+      "naive_accuracy": 0.9167
+    }
+  }
+}

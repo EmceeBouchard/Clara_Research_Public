@@ -1,0 +1,30 @@
+{
+ "tau_star": 0.1,
+ "selection_rule": "balanced-F1 on class-balanced anchor set (equal reasoning/none), grid [0.10,0.55] step 0.005, ties->smaller tau then higher balanced accuracy",
+ "balanced_set": {
+  "n": 96,
+  "reasoning": 48,
+  "none": 48,
+  "none_subsample_seed": 20260709
+ },
+ "f1_at_tau_star": 0.6563,
+ "bal_acc_at_tau_star": 0.5417,
+ "robustness_200_none_subsamples": {
+  "tau_star_median": 0.1,
+  "tau_star_frac_at_floor": 1.0,
+  "f1_median": 0.656,
+  "bal_acc_median": 0.542,
+  "ceiling_bal_acc_median": 0.625,
+  "ceiling_bal_acc_max": 0.677
+ },
+ "amax_discriminability_full160": {
+  "roc_auc": 0.597,
+  "mannwhitney_p": 0.027
+ },
+ "reliability_caveat": "tau* lands at the grid FLOOR (0.10) in 100% of subsamples: the frozen ONNXMiniLM embedder's max reasoning-prototype cosine (amax) barely separates v2-reasoning from none (AUC=0.597). The v2 additions (specificity razor, question-list boost, mid-stream shift) key on question-specificity/stacking features orthogonal to sentence-embedding similarity, so balanced-F1 is maximized by the loosest threshold (high recall, ~chance precision). tau*=0.10 is applied per the frozen protocol; this degeneracy is reported co-equal with all downstream statistics.",
+ "anchor_gold_dist": {
+  "reasoning": 48,
+  "none": 112,
+  "reasoning_rate": 0.3
+ }
+}

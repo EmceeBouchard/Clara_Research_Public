@@ -1,0 +1,100 @@
+{
+  "tau": 0.335,
+  "n_turn_pairs": 9284,
+  "none_as_state": {
+    "within_wf": {
+      "name": "within wf->wf",
+      "n": 9284,
+      "testable": true,
+      "chi2": 3017.1,
+      "dof": 144,
+      "p": 0.0,
+      "cramers_v": 0.165,
+      "perm_p": 0.0005,
+      "perm_z": 171.6,
+      "offdiag_chi2": 1213.7
+    },
+    "H_a_wf_to_rz": {
+      "name": "H_a",
+      "n": 9284,
+      "testable": true,
+      "chi2": 447.9,
+      "dof": 132,
+      "p": 5.4037571880907216e-36,
+      "cramers_v": 0.066,
+      "perm_p": 0.0005,
+      "perm_z": 19.8,
+      "offdiag_chi2": null
+    },
+    "H_b_rz_to_wf": {
+      "name": "H_b",
+      "n": 9284,
+      "testable": true,
+      "chi2": 375.8,
+      "dof": 132,
+      "p": 2.9304133825970863e-25,
+      "cramers_v": 0.061,
+      "perm_p": 0.0005,
+      "perm_z": 15.0,
+      "offdiag_chi2": null
+    },
+    "within_rz": {
+      "name": "within rz->rz",
+      "n": 9284,
+      "testable": true,
+      "chi2": 1445.5,
+      "dof": 121,
+      "p": 1.694405699426387e-225,
+      "cramers_v": 0.119,
+      "perm_p": 0.0005,
+      "perm_z": 36.3,
+      "offdiag_chi2": 800.5
+    }
+  },
+  "none_excluded": {
+    "within_rz_nonone": {
+      "name": "within rz-nn",
+      "n": 137,
+      "testable": true,
+      "chi2": 282.6,
+      "dof": 100,
+      "p": 2.4813473780911737e-19,
+      "cramers_v": 0.454,
+      "perm_p": 0.0005,
+      "perm_z": 10.8,
+      "offdiag_chi2": 95.7
+    },
+    "H_a_wf_to_rz_nonone": {
+      "name": "H_a nn",
+      "n": 584,
+      "testable": true,
+      "chi2": 310.6,
+      "dof": 120,
+      "p": 7.9310605825952035e-19,
+      "cramers_v": 0.231,
+      "perm_p": 0.0005,
+      "perm_z": 12.6,
+      "offdiag_chi2": null
+    },
+    "H_b_rz_to_wf_nonone": {
+      "name": "H_b nn",
+      "n": 603,
+      "testable": true,
+      "chi2": 269.5,
+      "dof": 120,
+      "p": 1.6596127376683992e-13,
+      "cramers_v": 0.211,
+      "perm_p": 0.0005,
+      "perm_z": 9.6,
+      "offdiag_chi2": null
+    }
+  },
+  "mutual_information_bits": {
+    "within_wf": 0.1778,
+    "within_rz": 0.0332,
+    "cross_wf_rz": 0.0338,
+    "cross_rz_wf": 0.0267
+  },
+  "H_c_verdict": "Within-facet carries MORE information than cross-facet. MI within-wf=0.178 bits >> cross wf->rz=0.034 ~ within-rz=0.033 > cross rz->wf=0.027. All cross-facet transitions ARE significant (none-as-state z=15-20; none-excluded V jumps to 0.21-0.23 by conditioning on reasoning-present), but the registers are more self-predictive than cross-predictive.",
+  "caveat": "Reasoning-facet reliability: classifier agrees with conversational anchors 93.3% on the none boundary and 90% full top-1 (n=60) \u2014 vastly better than PR#48's 31% because anchors now match the turn distribution. BUT the reasoning rate is highly tau-sensitive (21% at tau=0.25 -> 6.3% at tau=0.335 -> 2% at tau=0.40) and the max-agreement tau is biased toward strictness by the 87%-none anchor mix. All effects reported at the calibrated tau=0.335; the direction of every finding is stable across the 0.25-0.36 band. Human spot-check gates downstream use."
+}

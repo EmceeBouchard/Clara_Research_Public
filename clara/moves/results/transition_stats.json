@@ -1,0 +1,85 @@
+{
+  "n_transitions": 521,
+  "n_multi_msg_packets": 154,
+  "chi2_independence": 359.99,
+  "dof": 144,
+  "chi2_pvalue": 1.729055711671027e-20,
+  "cramers_v": 0.24,
+  "permutation_empirical_p": 0.0004997501249375312,
+  "permutation_z": 12.87,
+  "self_transition_rate": 0.238,
+  "offdiag_chi2": 202.59,
+  "verdict": "GO",
+  "top10_by_conditional_prob": [
+    {
+      "current": "verifying_own_reasoning",
+      "next": "verifying_own_reasoning",
+      "count": 12,
+      "p_next_given_current": 0.462,
+      "lift": 8.29
+    },
+    {
+      "current": "directive_task_command",
+      "next": "directive_task_command",
+      "count": 17,
+      "p_next_given_current": 0.315,
+      "lift": 3.22
+    },
+    {
+      "current": "grounding_in_current_events",
+      "next": "grounding_in_current_events",
+      "count": 25,
+      "p_next_given_current": 0.309,
+      "lift": 2.47
+    },
+    {
+      "current": "presenting_creative_work_for_feedback",
+      "next": "presenting_creative_work_for_feedback",
+      "count": 9,
+      "p_next_given_current": 0.281,
+      "lift": 4.44
+    },
+    {
+      "current": "quick_factual_lookup",
+      "next": "quick_factual_lookup",
+      "count": 12,
+      "p_next_given_current": 0.255,
+      "lift": 3.09
+    },
+    {
+      "current": "autobiographical_disclosure",
+      "next": "autobiographical_disclosure",
+      "count": 8,
+      "p_next_given_current": 0.229,
+      "lift": 3.22
+    },
+    {
+      "current": "probing_ai_capability_limits",
+      "next": "probing_ai_capability_limits",
+      "count": 7,
+      "p_next_given_current": 0.226,
+      "lift": 3.18
+    },
+    {
+      "current": "correcting_the_assistant",
+      "next": "directive_task_command",
+      "count": 4,
+      "p_next_given_current": 0.222,
+      "lift": 2.27
+    },
+    {
+      "current": "presenting_creative_work_for_feedback",
+      "next": "directive_task_command",
+      "count": 7,
+      "p_next_given_current": 0.219,
+      "lift": 2.23
+    },
+    {
+      "current": "probing_ai_capability_limits",
+      "next": "scope_reassessment",
+      "count": 6,
+      "p_next_given_current": 0.194,
+      "lift": 2.02
+    }
+  ]
+}

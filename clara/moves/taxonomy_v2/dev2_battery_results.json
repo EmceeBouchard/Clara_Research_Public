@@ -1,0 +1,151 @@
+{
+ "protocol": "taxonomy-v2-brass-ring, Task 4 dev2 battery",
+ "tau_star": 0.1,
+ "dev2_turns_post_quarantine": 9071,
+ "reasoning_rate_at_tau_star": 0.8172,
+ "n_turn_pairs_none_as_state": 8252,
+ "permutation_rng": 42,
+ "n_permutations": 1000,
+ "WITHIN_REASONING": {
+  "none_excluded": {
+   "n": 5891,
+   "chi2": 1371.55,
+   "dof": 100,
+   "p": 2.4736263044043252e-222,
+   "cramers_v": 0.1526,
+   "perm_p": 0.001,
+   "perm_z": 88.85,
+   "n_states_row": 11,
+   "n_states_col": 11,
+   "self_transition_rate": 0.2551,
+   "offdiag_chi2": 820.5,
+   "offdiag_dof": 100,
+   "offdiag_p": 1.3828049958497e-113,
+   "offdiag_cramers_v": 0.1367,
+   "offdiag_n": 4388
+  },
+  "none_as_state": {
+   "n": 8252,
+   "chi2": 1858.07,
+   "dof": 121,
+   "p": 1.3232706917610846e-308,
+   "cramers_v": 0.1431,
+   "perm_p": 0.001,
+   "perm_z": 108.32,
+   "n_states_row": 12,
+   "n_states_col": 12
+  }
+ },
+ "CROSS_FACET": {
+  "H_a_wf_to_rz": {
+   "none_as_state": {
+    "n": 8252,
+    "chi2": 1188.25,
+    "dof": 132,
+    "p": 2.5708234353806356e-169,
+    "cramers_v": 0.1144,
+    "perm_p": 0.001,
+    "perm_z": 64.06,
+    "n_states_row": 13,
+    "n_states_col": 12
+   },
+   "none_excluded": {
+    "n": 6833,
+    "chi2": 826.02,
+    "dof": 120,
+    "p": 7.902870489859839e-106,
+    "cramers_v": 0.1099,
+    "perm_p": 0.001,
+    "perm_z": 46.81,
+    "n_states_row": 13,
+    "n_states_col": 11
+   }
+  },
+  "H_b_rz_to_wf": {
+   "none_as_state": {
+    "n": 8252,
+    "chi2": 1116.89,
+    "dof": 132,
+    "p": 1.4525257877391042e-155,
+    "cramers_v": 0.1109,
+    "perm_p": 0.001,
+    "perm_z": 61.25,
+    "n_states_row": 12,
+    "n_states_col": 13
+   },
+   "none_excluded": {
+    "n": 6802,
+    "chi2": 866.19,
+    "dof": 120,
+    "p": 2.448645596763107e-113,
+    "cramers_v": 0.1128,
+    "perm_p": 0.001,
+    "perm_z": 50.49,
+    "n_states_row": 11,
+    "n_states_col": 13
+   }
+  }
+ },
+ "mutual_information_bits_none_as_state": {
+  "within_wf": 0.1879,
+  "within_rz": 0.1323,
+  "cross_wf_rz": 0.0971,
+  "cross_rz_wf": 0.0908
+ },
+ "PILOT_UNDER_TEST": {
+  "metric": "within_rz none-excluded Cramers_V",
+  "pilot_V": 0.454,
+  "pilot_n": 137,
+  "pilot_tau": 0.335
+ },
+ "tau_sensitivity_within_rz": [
+  {
+   "tau": 0.1,
+   "n": 5891,
+   "cramers_v": 0.1526,
+   "reasoning_rate": 0.817
+  },
+  {
+   "tau": 0.15,
+   "n": 3513,
+   "cramers_v": 0.1994,
+   "reasoning_rate": 0.6
+  },
+  {
+   "tau": 0.2,
+   "n": 1679,
+   "cramers_v": 0.2439,
+   "reasoning_rate": 0.381
+  },
+  {
+   "tau": 0.25,
+   "n": 679,
+   "cramers_v": 0.3015,
+   "reasoning_rate": 0.212
+  },
+  {
+   "tau": 0.3,
+   "n": 238,
+   "cramers_v": 0.4042,
+   "reasoning_rate": 0.108
+  },
+  {
+   "tau": 0.335,
+   "n": 110,
+   "cramers_v": 0.4699,
+   "reasoning_rate": 0.063
+  },
+  {
+   "tau": 0.4,
+   "n": 21,
+   "cramers_v": 0.9078,
+   "reasoning_rate": 0.021
+  }
+ ],
+ "HEADLINE": {
+  "finding_b_within_reasoning": "At the pre-registered balanced-F1 tau*=0.10, within-reasoning structure is highly SIGNIFICANT (perm_z=88.9, p<1e-200) but effect size V=0.153 \u2014 roughly one third of the pilot's V=0.45. The pilot value is NOT reproduced under honest v2 calibration.",
+  "why": "tau-sensitivity shows within-rz V is a smooth monotone function of tau (V=0.15@0.10 -> 0.47@0.335 -> 0.91@0.40) tracking the reasoning rate (82%->6%->2%). The pilot's V=0.45 sits at tau=0.335 where reasoning is rare (6.3%) and the surviving pairs are dominated by self-transitions. The structure is a strictness artifact: it is real at every tau but its magnitude is set by the gate, not by an intrinsic within-reasoning grammar. Reproduced: at tau=0.335 we recover V=0.470/n=110, matching the pilot's V=0.454/n=137.",
+  "significance_vs_effect": "Significance is not in question at any tau (permutation z >> 3 throughout); the confirmatory question 'is V within a credible band of the pilot 0.45' resolves NO at the calibrated tau. Off-diagonal survival (V=0.137, p~1e-113) confirms genuine move-sequencing beyond self-repetition, but at a modest magnitude."
+ },
+ "reliability_caveat": "tau*=0.10 is the grid FLOOR and reflects that the frozen ONNXMiniLM embedder barely separates v2-reasoning from none (anchor AUC=0.597). At this tau the classifier calls 82% of turns 'reasoning' vs the anchor gold's 30% \u2014 the none gate has largely collapsed. Every effect size above is therefore a LOWER bound on any intrinsic structure and an UPPER bound on the reasoning rate. The dose-response tau-sensitivity table is the honest summary: the within-reasoning finding's magnitude is tau-determined."
+}

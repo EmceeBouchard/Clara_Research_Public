@@ -1,0 +1,96 @@
+{
+  "register": "reasoning",
+  "n_transitions": 719,
+  "n_multiunit_docs": 74,
+  "n_moves": 11,
+  "n_label_units": 805,
+  "chi2": 771.03,
+  "dof": 100,
+  "chi2_pvalue": 3.665722562492957e-104,
+  "cramers_v": 0.327,
+  "permutation_empirical_p": 0.0004997501249375312,
+  "permutation_z": 48.5,
+  "self_transition_rate": 0.373,
+  "offdiag_chi2": 191.16,
+  "verdict": "GO",
+  "classifier_reliability": {
+    "gold_anchor_top1_agreement": 0.306,
+    "gold_anchor_top2_agreement": 0.361,
+    "n_gold_anchors": 36,
+    "free_label_top1_agreement": 0.5,
+    "n_free_label_eval": 14
+  },
+  "reliability_caveat": "Reasoning moves are semantically entangled; the embedding classifier agrees with LLM gold anchors only 30.6% top-1 / 36.1% top-2 (n=36, though those anchors are source-skewed toward operational_status/framework_naming). Free-label agreement (packet self-announced supersession/synthesis) is 50%. So the GO is robust in the LABELS but the underlying-move signal is bounded by label noise \u2014 weaker evidence than the workflow register. Human adjudication of a labeled sample is the needed v1 follow-up.",
+  "top10_by_conditional_prob": [
+    {
+      "current": "strategic_deprecation_and_supersession",
+      "next": "strategic_deprecation_and_supersession",
+      "count": 73,
+      "p_next_given_current": 0.537,
+      "lift": 3.42
+    },
+    {
+      "current": "mythic_autobiographical_reframing",
+      "next": "mythic_autobiographical_reframing",
+      "count": 23,
+      "p_next_given_current": 0.5,
+      "lift": 6.91
+    },
+    {
+      "current": "prescriptive_principle_distillation",
+      "next": "prescriptive_principle_distillation",
+      "count": 39,
+      "p_next_given_current": 0.406,
+      "lift": 2.78
+    },
+    {
+      "current": "self_critique_calibration",
+      "next": "self_critique_calibration",
+      "count": 23,
+      "p_next_given_current": 0.397,
+      "lift": 4.39
+    },
+    {
+      "current": "operational_status_reporting",
+      "next": "operational_status_reporting",
+      "count": 14,
+      "p_next_given_current": 0.378,
+      "lift": 6.48
+    },
+    {
+      "current": "historical_precedent_citation",
+      "next": "historical_precedent_citation",
+      "count": 6,
+      "p_next_given_current": 0.353,
+      "lift": 15.86
+    },
+    {
+      "current": "synthesis_integration",
+      "next": "synthesis_integration",
+      "count": 38,
+      "p_next_given_current": 0.342,
+      "lift": 2.26
+    },
+    {
+      "current": "risk_consequence_enumeration",
+      "next": "risk_consequence_enumeration",
+      "count": 19,
+      "p_next_given_current": 0.317,
+      "lift": 3.93
+    },
+    {
+      "current": "cross_domain_analogical_mapping",
+      "next": "cross_domain_analogical_mapping",
+      "count": 20,
+      "p_next_given_current": 0.303,
+      "lift": 3.35
+    },
+    {
+      "current": "comparative_differentiation",
+      "next": "synthesis_integration",
+      "count": 10,
+      "p_next_given_current": 0.208,
+      "lift": 1.37
+    }
+  ]
+}

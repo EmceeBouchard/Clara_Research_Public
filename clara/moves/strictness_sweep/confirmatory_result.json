@@ -1,0 +1,63 @@
+{
+  "shot": "single pre-registered confirmatory shot \u2014 S3, tau=0.195, executed ONCE",
+  "operating_point": {
+    "level": "S3",
+    "tau": 0.195
+  },
+  "quarantine_applied": true,
+  "holdout_turns_excluded": 3,
+  "holdout_classifiable_turns": 2567,
+  "turn_pairs": 2293,
+  "dev_prediction": {
+    "reasoning_rate": 0.393,
+    "total_cross_MI": 0.1561,
+    "mi_lift": 0.1368,
+    "H_a_V": 0.107,
+    "H_b_V": 0.101
+  },
+  "holdout_result": {
+    "reasoning_rate": 0.407,
+    "none_as_state": {
+      "H_a_wf_rz": {
+        "chi2": 428.5,
+        "dof": 132,
+        "p": 4.9450803416225913e-33,
+        "V": 0.13,
+        "n": 2293
+      },
+      "H_b_rz_wf": {
+        "chi2": 346.1,
+        "dof": 132,
+        "p": 4.103861534640649e-21,
+        "V": 0.117,
+        "n": 2293
+      },
+      "total_cross_MI": 0.2457,
+      "cross_wf_rz_MI": 0.1353,
+      "cross_rz_wf_MI": 0.1104,
+      "within_wf_MI": 0.2015,
+      "within_rz_MI": 0.1757,
+      "mi_lift": 0.1571,
+      "mi_null_mean": 0.0887,
+      "mi_perm_z": 21.0,
+      "mi_perm_p": 0.001
+    },
+    "none_excluded": {
+      "H_a_wf_rz": {
+        "chi2": 271.7,
+        "V": 0.17,
+        "n": 938
+      },
+      "H_b_rz_wf": {
+        "chi2": 237.0,
+        "V": 0.158,
+        "n": 951
+      }
+    }
+  },
+  "verdict": "CONFIRMED",
+  "headline": "The hold-out confirms the dev-split prediction. At S3 (tau=0.195), reasoning rate 40.7% vs predicted 39.3%; cross-facet MI lift 0.157 (z=21, p=0.001) vs predicted 0.137; both directional hypotheses significant (H_a wf->rz V=0.130, H_b rz->wf V=0.117, both p<1e-20). The cross-facet structure generalizes to unseen conversations. Within-facet MI (wf 0.202) still exceeds cross-facet per-direction, consistent with PR#50: registers are more self- than cross-predictive, but cross-facet coupling is real and replicates out-of-sample.",
+  "caveats": "Reasoning-facet reliability caveats from the sweep carry over: the single-prototype-set operationalization makes the strictness levels shallow, and the human spot-check agreement was 58% (29/50) with structured error families pending as taxonomy-v2. The confirmatory claim is specifically that the S3 cross-facet SIGNAL replicates out-of-sample at the pre-registered effect size \u2014 not that the reasoning taxonomy itself is validated (that awaits taxonomy-v2). Role-leak quarantine (18 turns, 3 in hold-out) applied before labeling.",
+  "one_shot_discipline": "No second attempt, no tau adjustment, no post-hoc level, no registry edit. This is the headline.",
+  "generated": "2026-07-05T00:26:12.248631+00:00"
+}

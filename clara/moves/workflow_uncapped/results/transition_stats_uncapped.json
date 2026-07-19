@@ -1,0 +1,95 @@
+{
+  "data": "uncapped openai+claude, true consecutive turns",
+  "n_transitions": 9330,
+  "n_multiturn_conversations": 680,
+  "n_user_turns_labelset": 10219,
+  "chi2_independence": 3334.57,
+  "dof": 144,
+  "chi2_pvalue": 0.0,
+  "cramers_v": 0.173,
+  "permutation_empirical_p": 0.0004997501249375312,
+  "permutation_z": 188.0,
+  "self_transition_rate": 0.231,
+  "offdiag_chi2": 1325.59,
+  "verdict": "GO",
+  "vs_pr47": {
+    "pr47_chi2": 359.99,
+    "pr47_cramers_v": 0.24,
+    "pr47_transitions": 521,
+    "matrix_shape_pearson_r": 0.698,
+    "matrix_shape_spearman": 0.517,
+    "interpretation": "GO strengthens massively in significance (chi2 360->3335, z 13->188) at 18x transitions; effect size regularizes downward (V 0.24->0.17) as capped 5-turn samples over-concentrated within-conversation runs; matrix shape correlates r=0.70 (same structure, refined). Self-transition rate stable (23.8%->23.1%): mode-persistence is real, not a capping artifact."
+  },
+  "top10_by_conditional_prob": [
+    {
+      "current": "quick_factual_lookup",
+      "next": "quick_factual_lookup",
+      "count": 416,
+      "p_next_given_current": 0.332,
+      "lift": 2.55
+    },
+    {
+      "current": "grounding_in_current_events",
+      "next": "grounding_in_current_events",
+      "count": 329,
+      "p_next_given_current": 0.283,
+      "lift": 2.33
+    },
+    {
+      "current": "autobiographical_disclosure",
+      "next": "autobiographical_disclosure",
+      "count": 184,
+      "p_next_given_current": 0.25,
+      "lift": 3.14
+    },
+    {
+      "current": "calibrating_credence",
+      "next": "calibrating_credence",
+      "count": 142,
+      "p_next_given_current": 0.234,
+      "lift": 3.55
+    },
+    {
+      "current": "directive_task_command",
+      "next": "directive_task_command",
+      "count": 168,
+      "p_next_given_current": 0.23,
+      "lift": 2.9
+    },
+    {
+      "current": "correcting_the_assistant",
+      "next": "correcting_the_assistant",
+      "count": 129,
+      "p_next_given_current": 0.227,
+      "lift": 3.7
+    },
+    {
+      "current": "presenting_creative_work_for_feedback",
+      "next": "presenting_creative_work_for_feedback",
+      "count": 108,
+      "p_next_given_current": 0.223,
+      "lift": 4.37
+    },
+    {
+      "current": "verifying_own_reasoning",
+      "next": "verifying_own_reasoning",
+      "count": 137,
+      "p_next_given_current": 0.222,
+      "lift": 3.31
+    },
+    {
+      "current": "venting_frustration",
+      "next": "venting_frustration",
+      "count": 138,
+      "p_next_given_current": 0.197,
+      "lift": 2.62
+    },
+    {
+      "current": "scope_reassessment",
+      "next": "scope_reassessment",
+      "count": 180,
+      "p_next_given_current": 0.196,
+      "lift": 1.96
+    }
+  ]
+}

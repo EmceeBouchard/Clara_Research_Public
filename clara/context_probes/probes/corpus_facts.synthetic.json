@@ -1,0 +1,722 @@
+[
+  {
+    "doc_id": "doc_0000",
+    "topic": "hydrology",
+    "retrieval_topic": "hydrology_saltcairn",
+    "entity": "the Saltcairn Aquifer",
+    "value": "5.3403",
+    "fact_text": "The Saltcairn Aquifer has a measured coefficient of 5.3403.",
+    "keywords": [
+      "hydrology",
+      "saltcairn"
+    ]
+  },
+  {
+    "doc_id": "doc_0001",
+    "topic": "phonon_dispersion",
+    "retrieval_topic": "phonon_dispersion_cindergate",
+    "entity": "the Cindergate lattice sample",
+    "value": "5.8390",
+    "fact_text": "The Cindergate lattice sample is rated at 5.8390 under the current standard.",
+    "keywords": [
+      "phonon_dispersion",
+      "cindergate"
+    ]
+  },
+  {
+    "doc_id": "doc_0002",
+    "topic": "trade_law",
+    "retrieval_topic": "trade_law_duskmere",
+    "entity": "Clause Duskmere of the accord",
+    "value": "3.5205",
+    "fact_text": "Clause Duskmere of the accord carries a reference value of 3.5205.",
+    "keywords": [
+      "trade_law",
+      "duskmere"
+    ]
+  },
+  {
+    "doc_id": "doc_0003",
+    "topic": "mycology",
+    "retrieval_topic": "mycology_ironvale",
+    "entity": "the Ironvale spore strain",
+    "value": "4.8975",
+    "fact_text": "The Ironvale spore strain shows a baseline reading of 4.8975.",
+    "keywords": [
+      "mycology",
+      "ironvale"
+    ]
+  },
+  {
+    "doc_id": "doc_0004",
+    "topic": "orbital_mechanics",
+    "retrieval_topic": "orbital_mechanics_kestrel",
+    "entity": "the Kestrel transfer orbit",
+    "value": "7.6967",
+    "fact_text": "The Kestrel transfer orbit is rated at 7.6967 under the current standard.",
+    "keywords": [
+      "orbital_mechanics",
+      "kestrel"
+    ]
+  },
+  {
+    "doc_id": "doc_0005",
+    "topic": "typography_history",
+    "retrieval_topic": "typography_history_blackmarsh",
+    "entity": "the Blackmarsh type foundry",
+    "value": "6.2922",
+    "fact_text": "The Blackmarsh type foundry carries a reference value of 6.2922.",
+    "keywords": [
+      "typography_history",
+      "blackmarsh"
+    ]
+  },
+  {
+    "doc_id": "doc_0006",
+    "topic": "coral_taxonomy",
+    "retrieval_topic": "coral_taxonomy_wrenfield",
+    "entity": "the Wrenfield reef colony",
+    "value": "5.8346",
+    "fact_text": "The Wrenfield reef colony shows a baseline reading of 5.8346.",
+    "keywords": [
+      "coral_taxonomy",
+      "wrenfield"
+    ]
+  },
+  {
+    "doc_id": "doc_0007",
+    "topic": "cryptographic_hashing",
+    "retrieval_topic": "cryptographic_hashing_kelmscott",
+    "entity": "the Kelmscott hash variant",
+    "value": "3.8215",
+    "fact_text": "The Kelmscott hash variant is rated at 3.8215 under the current standard.",
+    "keywords": [
+      "cryptographic_hashing",
+      "kelmscott"
+    ]
+  },
+  {
+    "doc_id": "doc_0008",
+    "topic": "medieval_falconry",
+    "retrieval_topic": "medieval_falconry_verrick",
+    "entity": "the Verrick mews register",
+    "value": "9.3893",
+    "fact_text": "The Verrick mews register carries a reference value of 9.3893.",
+    "keywords": [
+      "medieval_falconry",
+      "verrick"
+    ]
+  },
+  {
+    "doc_id": "doc_0009",
+    "topic": "seismic_retrofit",
+    "retrieval_topic": "seismic_retrofit_thornwake",
+    "entity": "the Thornwake retrofit standard",
+    "value": "4.3939",
+    "fact_text": "The Thornwake retrofit standard shows a baseline reading of 4.3939.",
+    "keywords": [
+      "seismic_retrofit",
+      "thornwake"
+    ]
+  },
+  {
+    "doc_id": "doc_0010",
+    "topic": "tidal_energy",
+    "retrieval_topic": "tidal_energy_halloway",
+    "entity": "the Halloway turbine array",
+    "value": "6.5150",
+    "fact_text": "The Halloway turbine array carries a reference value of 6.5150.",
+    "keywords": [
+      "tidal_energy",
+      "halloway"
+    ]
+  },
+  {
+    "doc_id": "doc_0011",
+    "topic": "linguistic_drift",
+    "retrieval_topic": "linguistic_drift_ravensmoor",
+    "entity": "the Ravensmoor dialect corpus",
+    "value": "8.5288",
+    "fact_text": "The Ravensmoor dialect corpus shows a baseline reading of 8.5288.",
+    "keywords": [
+      "linguistic_drift",
+      "ravensmoor"
+    ]
+  },
+  {
+    "doc_id": "doc_0012",
+    "topic": "vineyard_soil",
+    "retrieval_topic": "vineyard_soil_pemberly",
+    "entity": "the Pemberly soil plot",
+    "value": "5.7484",
+    "fact_text": "The Pemberly soil plot was recorded at index 5.7484.",
+    "keywords": [
+      "vineyard_soil",
+      "pemberly"
+    ]
+  },
+  {
+    "doc_id": "doc_0013",
+    "topic": "avionics",
+    "retrieval_topic": "avionics_ossuary",
+    "entity": "the Ossuary avionics bus",
+    "value": "8.4857",
+    "fact_text": "The Ossuary avionics bus shows a baseline reading of 8.4857.",
+    "keywords": [
+      "avionics",
+      "ossuary"
+    ]
+  },
+  {
+    "doc_id": "doc_0014",
+    "topic": "glacial_geology",
+    "retrieval_topic": "glacial_geology_glasspool",
+    "entity": "the Glasspool moraine field",
+    "value": "4.4186",
+    "fact_text": "The Glasspool moraine field carries a reference value of 4.4186.",
+    "keywords": [
+      "glacial_geology",
+      "glasspool"
+    ]
+  },
+  {
+    "doc_id": "doc_0015",
+    "topic": "hydrology",
+    "retrieval_topic": "hydrology_trellis",
+    "entity": "the Trellis Aquifer",
+    "value": "3.2200",
+    "fact_text": "The Trellis Aquifer is rated at 3.2200 under the current standard.",
+    "keywords": [
+      "hydrology",
+      "trellis"
+    ]
+  },
+  {
+    "doc_id": "doc_0016",
+    "topic": "phonon_dispersion",
+    "retrieval_topic": "phonon_dispersion_fennwick",
+    "entity": "the Fennwick lattice sample",
+    "value": "8.7384",
+    "fact_text": "The Fennwick lattice sample has a measured coefficient of 8.7384.",
+    "keywords": [
+      "phonon_dispersion",
+      "fennwick"
+    ]
+  },
+  {
+    "doc_id": "doc_0017",
+    "topic": "trade_law",
+    "retrieval_topic": "trade_law_marrowline",
+    "entity": "Clause Marrowline of the accord",
+    "value": "7.1707",
+    "fact_text": "Clause Marrowline of the accord was recorded at index 7.1707.",
+    "keywords": [
+      "trade_law",
+      "marrowline"
+    ]
+  },
+  {
+    "doc_id": "doc_0018",
+    "topic": "mycology",
+    "retrieval_topic": "mycology_skerrow",
+    "entity": "the Skerrow spore strain",
+    "value": "3.9159",
+    "fact_text": "The Skerrow spore strain is rated at 3.9159 under the current standard.",
+    "keywords": [
+      "mycology",
+      "skerrow"
+    ]
+  },
+  {
+    "doc_id": "doc_0019",
+    "topic": "orbital_mechanics",
+    "retrieval_topic": "orbital_mechanics_aldergrove",
+    "entity": "the Aldergrove transfer orbit",
+    "value": "5.3617",
+    "fact_text": "The Aldergrove transfer orbit is rated at 5.3617 under the current standard.",
+    "keywords": [
+      "orbital_mechanics",
+      "aldergrove"
+    ]
+  },
+  {
+    "doc_id": "doc_0020",
+    "topic": "typography_history",
+    "retrieval_topic": "typography_history_saltcairn96",
+    "entity": "the Saltcairn96 type foundry",
+    "value": "5.6744",
+    "fact_text": "The Saltcairn96 type foundry was recorded at index 5.6744.",
+    "keywords": [
+      "typography_history",
+      "saltcairn96"
+    ]
+  },
+  {
+    "doc_id": "doc_0021",
+    "topic": "coral_taxonomy",
+    "retrieval_topic": "coral_taxonomy_cindergate92",
+    "entity": "the Cindergate92 reef colony",
+    "value": "6.9525",
+    "fact_text": "The Cindergate92 reef colony was recorded at index 6.9525.",
+    "keywords": [
+      "coral_taxonomy",
+      "cindergate92"
+    ]
+  },
+  {
+    "doc_id": "doc_0022",
+    "topic": "cryptographic_hashing",
+    "retrieval_topic": "cryptographic_hashing_duskmere92",
+    "entity": "the Duskmere92 hash variant",
+    "value": "4.9132",
+    "fact_text": "The Duskmere92 hash variant was recorded at index 4.9132.",
+    "keywords": [
+      "cryptographic_hashing",
+      "duskmere92"
+    ]
+  },
+  {
+    "doc_id": "doc_0023",
+    "topic": "medieval_falconry",
+    "retrieval_topic": "medieval_falconry_ironvale81",
+    "entity": "the Ironvale81 mews register",
+    "value": "1.1633",
+    "fact_text": "The Ironvale81 mews register carries a reference value of 1.1633.",
+    "keywords": [
+      "medieval_falconry",
+      "ironvale81"
+    ]
+  },
+  {
+    "doc_id": "doc_0024",
+    "topic": "seismic_retrofit",
+    "retrieval_topic": "seismic_retrofit_kestrel76",
+    "entity": "the Kestrel76 retrofit standard",
+    "value": "6.3984",
+    "fact_text": "The Kestrel76 retrofit standard carries a reference value of 6.3984.",
+    "keywords": [
+      "seismic_retrofit",
+      "kestrel76"
+    ]
+  },
+  {
+    "doc_id": "doc_0025",
+    "topic": "tidal_energy",
+    "retrieval_topic": "tidal_energy_blackmarsh26",
+    "entity": "the Blackmarsh26 turbine array",
+    "value": "3.2839",
+    "fact_text": "The Blackmarsh26 turbine array was recorded at index 3.2839.",
+    "keywords": [
+      "tidal_energy",
+      "blackmarsh26"
+    ]
+  },
+  {
+    "doc_id": "doc_0026",
+    "topic": "linguistic_drift",
+    "retrieval_topic": "linguistic_drift_wrenfield23",
+    "entity": "the Wrenfield23 dialect corpus",
+    "value": "2.8031",
+    "fact_text": "The Wrenfield23 dialect corpus shows a baseline reading of 2.8031.",
+    "keywords": [
+      "linguistic_drift",
+      "wrenfield23"
+    ]
+  },
+  {
+    "doc_id": "doc_0027",
+    "topic": "vineyard_soil",
+    "retrieval_topic": "vineyard_soil_kelmscott73",
+    "entity": "the Kelmscott73 soil plot",
+    "value": "9.1636",
+    "fact_text": "The Kelmscott73 soil plot is rated at 9.1636 under the current standard.",
+    "keywords": [
+      "vineyard_soil",
+      "kelmscott73"
+    ]
+  },
+  {
+    "doc_id": "doc_0028",
+    "topic": "avionics",
+    "retrieval_topic": "avionics_verrick45",
+    "entity": "the Verrick45 avionics bus",
+    "value": "2.9627",
+    "fact_text": "The Verrick45 avionics bus has a measured coefficient of 2.9627.",
+    "keywords": [
+      "avionics",
+      "verrick45"
+    ]
+  },
+  {
+    "doc_id": "doc_0029",
+    "topic": "glacial_geology",
+    "retrieval_topic": "glacial_geology_thornwake18",
+    "entity": "the Thornwake18 moraine field",
+    "value": "5.2990",
+    "fact_text": "The Thornwake18 moraine field is rated at 5.2990 under the current standard.",
+    "keywords": [
+      "glacial_geology",
+      "thornwake18"
+    ]
+  },
+  {
+    "doc_id": "doc_0030",
+    "topic": "hydrology",
+    "retrieval_topic": "hydrology_halloway40",
+    "entity": "the Halloway40 Aquifer",
+    "value": "5.2268",
+    "fact_text": "The Halloway40 Aquifer is rated at 5.2268 under the current standard.",
+    "keywords": [
+      "hydrology",
+      "halloway40"
+    ]
+  },
+  {
+    "doc_id": "doc_0031",
+    "topic": "phonon_dispersion",
+    "retrieval_topic": "phonon_dispersion_ravensmoor68",
+    "entity": "the Ravensmoor68 lattice sample",
+    "value": "6.1586",
+    "fact_text": "The Ravensmoor68 lattice sample has a measured coefficient of 6.1586.",
+    "keywords": [
+      "phonon_dispersion",
+      "ravensmoor68"
+    ]
+  },
+  {
+    "doc_id": "doc_0032",
+    "topic": "trade_law",
+    "retrieval_topic": "trade_law_pemberly42",
+    "entity": "Clause Pemberly42 of the accord",
+    "value": "6.3540",
+    "fact_text": "Clause Pemberly42 of the accord is rated at 6.3540 under the current standard.",
+    "keywords": [
+      "trade_law",
+      "pemberly42"
+    ]
+  },
+  {
+    "doc_id": "doc_0033",
+    "topic": "mycology",
+    "retrieval_topic": "mycology_ossuary73",
+    "entity": "the Ossuary73 spore strain",
+    "value": "9.9465",
+    "fact_text": "The Ossuary73 spore strain is rated at 9.9465 under the current standard.",
+    "keywords": [
+      "mycology",
+      "ossuary73"
+    ]
+  },
+  {
+    "doc_id": "doc_0034",
+    "topic": "orbital_mechanics",
+    "retrieval_topic": "orbital_mechanics_glasspool30",
+    "entity": "the Glasspool30 transfer orbit",
+    "value": "4.5858",
+    "fact_text": "The Glasspool30 transfer orbit has a measured coefficient of 4.5858.",
+    "keywords": [
+      "orbital_mechanics",
+      "glasspool30"
+    ]
+  },
+  {
+    "doc_id": "doc_0035",
+    "topic": "typography_history",
+    "retrieval_topic": "typography_history_trellis50",
+    "entity": "the Trellis50 type foundry",
+    "value": "9.3573",
+    "fact_text": "The Trellis50 type foundry was recorded at index 9.3573.",
+    "keywords": [
+      "typography_history",
+      "trellis50"
+    ]
+  },
+  {
+    "doc_id": "doc_0036",
+    "topic": "coral_taxonomy",
+    "retrieval_topic": "coral_taxonomy_fennwick35",
+    "entity": "the Fennwick35 reef colony",
+    "value": "7.4525",
+    "fact_text": "The Fennwick35 reef colony carries a reference value of 7.4525.",
+    "keywords": [
+      "coral_taxonomy",
+      "fennwick35"
+    ]
+  },
+  {
+    "doc_id": "doc_0037",
+    "topic": "cryptographic_hashing",
+    "retrieval_topic": "cryptographic_hashing_marrowline56",
+    "entity": "the Marrowline56 hash variant",
+    "value": "4.6825",
+    "fact_text": "The Marrowline56 hash variant was recorded at index 4.6825.",
+    "keywords": [
+      "cryptographic_hashing",
+      "marrowline56"
+    ]
+  },
+  {
+    "doc_id": "doc_0038",
+    "topic": "medieval_falconry",
+    "retrieval_topic": "medieval_falconry_skerrow77",
+    "entity": "the Skerrow77 mews register",
+    "value": "5.8010",
+    "fact_text": "The Skerrow77 mews register was recorded at index 5.8010.",
+    "keywords": [
+      "medieval_falconry",
+      "skerrow77"
+    ]
+  },
+  {
+    "doc_id": "doc_0039",
+    "topic": "seismic_retrofit",
+    "retrieval_topic": "seismic_retrofit_aldergrove84",
+    "entity": "the Aldergrove84 retrofit standard",
+    "value": "6.7970",
+    "fact_text": "The Aldergrove84 retrofit standard has a measured coefficient of 6.7970.",
+    "keywords": [
+      "seismic_retrofit",
+      "aldergrove84"
+    ]
+  },
+  {
+    "doc_id": "doc_0040",
+    "topic": "tidal_energy",
+    "retrieval_topic": "tidal_energy_saltcairn42",
+    "entity": "the Saltcairn42 turbine array",
+    "value": "7.8547",
+    "fact_text": "The Saltcairn42 turbine array has a measured coefficient of 7.8547.",
+    "keywords": [
+      "tidal_energy",
+      "saltcairn42"
+    ]
+  },
+  {
+    "doc_id": "doc_0041",
+    "topic": "linguistic_drift",
+    "retrieval_topic": "linguistic_drift_cindergate10",
+    "entity": "the Cindergate10 dialect corpus",
+    "value": "1.1067",
+    "fact_text": "The Cindergate10 dialect corpus carries a reference value of 1.1067.",
+    "keywords": [
+      "linguistic_drift",
+      "cindergate10"
+    ]
+  },
+  {
+    "doc_id": "doc_0042",
+    "topic": "vineyard_soil",
+    "retrieval_topic": "vineyard_soil_duskmere26",
+    "entity": "the Duskmere26 soil plot",
+    "value": "8.8876",
+    "fact_text": "The Duskmere26 soil plot shows a baseline reading of 8.8876.",
+    "keywords": [
+      "vineyard_soil",
+      "duskmere26"
+    ]
+  },
+  {
+    "doc_id": "doc_0043",
+    "topic": "avionics",
+    "retrieval_topic": "avionics_ironvale51",
+    "entity": "the Ironvale51 avionics bus",
+    "value": "6.2004",
+    "fact_text": "The Ironvale51 avionics bus carries a reference value of 6.2004.",
+    "keywords": [
+      "avionics",
+      "ironvale51"
+    ]
+  },
+  {
+    "doc_id": "doc_0044",
+    "topic": "glacial_geology",
+    "retrieval_topic": "glacial_geology_kestrel69",
+    "entity": "the Kestrel69 moraine field",
+    "value": "7.3244",
+    "fact_text": "The Kestrel69 moraine field was recorded at index 7.3244.",
+    "keywords": [
+      "glacial_geology",
+      "kestrel69"
+    ]
+  },
+  {
+    "doc_id": "doc_0045",
+    "topic": "hydrology",
+    "retrieval_topic": "hydrology_blackmarsh8",
+    "entity": "the Blackmarsh8 Aquifer",
+    "value": "2.7038",
+    "fact_text": "The Blackmarsh8 Aquifer was recorded at index 2.7038.",
+    "keywords": [
+      "hydrology",
+      "blackmarsh8"
+    ]
+  },
+  {
+    "doc_id": "doc_0046",
+    "topic": "phonon_dispersion",
+    "retrieval_topic": "phonon_dispersion_wrenfield29",
+    "entity": "the Wrenfield29 lattice sample",
+    "value": "5.5970",
+    "fact_text": "The Wrenfield29 lattice sample shows a baseline reading of 5.5970.",
+    "keywords": [
+      "phonon_dispersion",
+      "wrenfield29"
+    ]
+  },
+  {
+    "doc_id": "doc_0047",
+    "topic": "trade_law",
+    "retrieval_topic": "trade_law_kelmscott51",
+    "entity": "Clause Kelmscott51 of the accord",
+    "value": "5.1546",
+    "fact_text": "Clause Kelmscott51 of the accord carries a reference value of 5.1546.",
+    "keywords": [
+      "trade_law",
+      "kelmscott51"
+    ]
+  },
+  {
+    "doc_id": "doc_0048",
+    "topic": "mycology",
+    "retrieval_topic": "mycology_verrick18",
+    "entity": "the Verrick18 spore strain",
+    "value": "2.6915",
+    "fact_text": "The Verrick18 spore strain is rated at 2.6915 under the current standard.",
+    "keywords": [
+      "mycology",
+      "verrick18"
+    ]
+  },
+  {
+    "doc_id": "doc_0049",
+    "topic": "orbital_mechanics",
+    "retrieval_topic": "orbital_mechanics_thornwake58",
+    "entity": "the Thornwake58 transfer orbit",
+    "value": "7.1713",
+    "fact_text": "The Thornwake58 transfer orbit carries a reference value of 7.1713.",
+    "keywords": [
+      "orbital_mechanics",
+      "thornwake58"
+    ]
+  },
+  {
+    "doc_id": "doc_0050",
+    "topic": "typography_history",
+    "retrieval_topic": "typography_history_halloway70",
+    "entity": "the Halloway70 type foundry",
+    "value": "5.3119",
+    "fact_text": "The Halloway70 type foundry has a measured coefficient of 5.3119.",
+    "keywords": [
+      "typography_history",
+      "halloway70"
+    ]
+  },
+  {
+    "doc_id": "doc_0051",
+    "topic": "coral_taxonomy",
+    "retrieval_topic": "coral_taxonomy_ravensmoor43",
+    "entity": "the Ravensmoor43 reef colony",
+    "value": "3.9935",
+    "fact_text": "The Ravensmoor43 reef colony was recorded at index 3.9935.",
+    "keywords": [
+      "coral_taxonomy",
+      "ravensmoor43"
+    ]
+  },
+  {
+    "doc_id": "doc_0052",
+    "topic": "cryptographic_hashing",
+    "retrieval_topic": "cryptographic_hashing_pemberly2",
+    "entity": "the Pemberly2 hash variant",
+    "value": "4.3453",
+    "fact_text": "The Pemberly2 hash variant has a measured coefficient of 4.3453.",
+    "keywords": [
+      "cryptographic_hashing",
+      "pemberly2"
+    ]
+  },
+  {
+    "doc_id": "doc_0053",
+    "topic": "medieval_falconry",
+    "retrieval_topic": "medieval_falconry_ossuary63",
+    "entity": "the Ossuary63 mews register",
+    "value": "6.2152",
+    "fact_text": "The Ossuary63 mews register carries a reference value of 6.2152.",
+    "keywords": [
+      "medieval_falconry",
+      "ossuary63"
+    ]
+  },
+  {
+    "doc_id": "doc_0054",
+    "topic": "seismic_retrofit",
+    "retrieval_topic": "seismic_retrofit_glasspool35",
+    "entity": "the Glasspool35 retrofit standard",
+    "value": "4.1769",
+    "fact_text": "The Glasspool35 retrofit standard was recorded at index 4.1769.",
+    "keywords": [
+      "seismic_retrofit",
+      "glasspool35"
+    ]
+  },
+  {
+    "doc_id": "doc_0055",
+    "topic": "tidal_energy",
+    "retrieval_topic": "tidal_energy_trellis87",
+    "entity": "the Trellis87 turbine array",
+    "value": "4.9517",
+    "fact_text": "The Trellis87 turbine array is rated at 4.9517 under the current standard.",
+    "keywords": [
+      "tidal_energy",
+      "trellis87"
+    ]
+  },
+  {
+    "doc_id": "doc_0056",
+    "topic": "linguistic_drift",
+    "retrieval_topic": "linguistic_drift_fennwick26",
+    "entity": "the Fennwick26 dialect corpus",
+    "value": "7.1888",
+    "fact_text": "The Fennwick26 dialect corpus shows a baseline reading of 7.1888.",
+    "keywords": [
+      "linguistic_drift",
+      "fennwick26"
+    ]
+  },
+  {
+    "doc_id": "doc_0057",
+    "topic": "vineyard_soil",
+    "retrieval_topic": "vineyard_soil_marrowline8",
+    "entity": "the Marrowline8 soil plot",
+    "value": "2.3247",
+    "fact_text": "The Marrowline8 soil plot shows a baseline reading of 2.3247.",
+    "keywords": [
+      "vineyard_soil",
+      "marrowline8"
+    ]
+  },
+  {
+    "doc_id": "doc_0058",
+    "topic": "avionics",
+    "retrieval_topic": "avionics_skerrow99",
+    "entity": "the Skerrow99 avionics bus",
+    "value": "6.9742",
+    "fact_text": "The Skerrow99 avionics bus is rated at 6.9742 under the current standard.",
+    "keywords": [
+      "avionics",
+      "skerrow99"
+    ]
+  },
+  {
+    "doc_id": "doc_0059",
+    "topic": "glacial_geology",
+    "retrieval_topic": "glacial_geology_aldergrove40",
+    "entity": "the Aldergrove40 moraine field",
+    "value": "3.9937",
+    "fact_text": "The Aldergrove40 moraine field carries a reference value of 3.9937.",
+    "keywords": [
+      "glacial_geology",
+      "aldergrove40"
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "corpus": "openai_ts (timestamped, +255 recovered convs) + claude; reasoning from packets+essays (unchanged)",
+  "headline": "Timestamped OpenAI did NOT widen the join: week-pairs with both registers active stayed at 20 (PR#48 also 20). The binding constraint was never workflow timestamps \u2014 it is REASONING-register sparsity: reasoning is dated in only 23 weeks total (2025-10 to 2026-06), 20 overlapping workflow. The 132-week workflow span has no dated reasoning to align against before 2025-10.",
+  "workflow_dated_turns": 10713,
+  "workflow_dated_turns_pr48": 4066,
+  "reasoning_dated_units": 622,
+  "reasoning_active_weeks": 23,
+  "weeks_both_active": 20,
+  "weeks_both_active_pr48": 20,
+  "workflow_turns_in_overlap": 4391,
+  "workflow_turns_in_overlap_pr48": 3920,
+  "fine_grained": {
+    "H_a_wf_to_rz": {
+      "n_pairs": 21,
+      "cramers_v": 0.693,
+      "perm_p": 0.3543,
+      "pairs_per_cell": 0.3,
+      "verdict": "UNDERPOWERED (high V is small-sample artifact)"
+    },
+    "H_b_rz_to_wf": {
+      "n_pairs": 19,
+      "cramers_v": 0.772,
+      "perm_p": 0.1412,
+      "pairs_per_cell": 0.27,
+      "verdict": "UNDERPOWERED"
+    }
+  },
+  "coarse_3x3": {
+    "H_a_wf_to_rz": {
+      "cramers_v": 0.272,
+      "perm_p": 0.7351,
+      "n_pairs": 21
+    },
+    "H_b_rz_to_wf": {
+      "cramers_v": 0.471,
+      "perm_p": 0.072,
+      "n_pairs": 19
+    },
+    "within_wf": {
+      "cramers_v": 0.113,
+      "perm_p": 0.5219,
+      "n_pairs": 129
+    },
+    "within_rz": {
+      "cramers_v": 0.437,
+      "perm_p": 0.3047,
+      "n_pairs": 15
+    }
+  },
+  "daily_3x3": {
+    "H_a_wf_to_rz": {
+      "cramers_v": 0.189,
+      "perm_p": 0.8292,
+      "n_pairs": 26
+    },
+    "H_b_rz_to_wf": {
+      "cramers_v": 0.159,
+      "perm_p": 0.9412,
+      "n_pairs": 23
+    }
+  },
+  "verdict_Ha": "NO RELIABLE SIGNAL \u2014 unstable across binnings, never significant",
+  "verdict_Hb": "NO RELIABLE SIGNAL \u2014 near-significant weekly (p=0.07) but null daily (p=0.94); not robust",
+  "verdict_Hc": "NO SUPPORT \u2014 cross-register V never exceeds within-register at significance",
+  "direction_instability": "The cross-register DIRECTION flips between corpora: PR#48 favored wf->rz (V=0.42) with rz->wf null; v1 favors rz->wf (V=0.47, p=0.07) with wf->rz null (V=0.27). A conclusion that flips when you swap one corpus for a strictly-better version of the same register is not a conclusion \u2014 it is noise at ~20 pairs.",
+  "new_confident_finding": "The denser corpus DID power one thing: within-workflow weekly transition now has 129 pairs (14/cell) and is NULL (V=0.113, p=0.5219). The dominant weekly workflow super-class is essentially memoryless week-to-week \u2014 a confident statement PR#48's 42 pairs could not make.",
+  "what_would_actually_fix_it": "NOT more workflow timestamps (already have 132 weeks). The fix is DATING MORE REASONING material: only 23 weeks carry any dated reasoning unit. Either (a) recover dates on more packets/essays, or (b) treat undated reasoning docs via content-based temporal anchoring. Until reasoning is dated across more of the 132-week workflow span, the cross-register question stays underpowered regardless of workflow density."
+}
