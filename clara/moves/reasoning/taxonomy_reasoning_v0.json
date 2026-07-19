@@ -1,0 +1,135 @@
+{
+  "moves": [
+    {
+      "name": "cross_domain_analogical_mapping",
+      "gloss": "A concept or principle from one domain (Buddhist/Daoist/Stoic philosophy, mindfulness, etc.) is mapped onto a target domain (coding, AI development, Agile practice) to establish relevance or applicability.",
+      "inclusion": "Passages that take a named concept from a source tradition and explicitly translate it into a practical implication for coding, AI ethics, or system design, often via 'AI/Coding Relevance' bullets or comparison-table rows pairing one tradition with one application.",
+      "exclusion": "Differs from synthesis_integration, which fuses several frameworks into one new unified stance rather than translating a single external concept one-to-one into a new domain; differs from historical_precedent_citation, which invokes a historical figure/event rather than an abstract philosophical concept.",
+      "example_indices": [
+        42,
+        54,
+        78,
+        97,
+        117
+      ]
+    },
+    {
+      "name": "framework_naming_and_glossing",
+      "gloss": "Coining or listing the named sub-components ('moves') of one's own theoretical apparatus and briefly glossing what each does, treating them as load-bearing architecture.",
+      "inclusion": "Text that enumerates internally-branded terms (e.g., 'Polanyi move,' 'Sophimatics move') as parts of a personal theory and explains their function or origin, including defenses of the framework's own genesis.",
+      "exclusion": "Differs from cross_domain_analogical_mapping, which applies an external, non-authored concept to a new field; here the concepts are the author's own coined constructs being catalogued/defended.",
+      "example_indices": [
+        10,
+        91,
+        105
+      ]
+    },
+    {
+      "name": "strategic_deprecation_and_supersession",
+      "gloss": "An explicit declaration that a prior plan, model, diagnosis, or document is obsolete/abandoned and is being replaced by a new directive or status.",
+      "inclusion": "Language of 'supersedes,' 'DEPRECATED,' 'total abandonment,' or a named 'divorce'/pivot away from a previously operative plan, marking a hard state-transition rather than a routine update.",
+      "exclusion": "Differs from operational_status_reporting, which neutrally states current infrastructure/health facts without framing them as replacing something prior; this move specifically foregrounds the act of discarding an earlier model.",
+      "example_indices": [
+        6,
+        34,
+        60,
+        86,
+        110
+      ]
+    },
+    {
+      "name": "comparative_differentiation",
+      "gloss": "Positioning a subject or archetype by explicit contrast against named alternative stances or roles, often via 'Vs. X' headers or side-by-side comparison tables.",
+      "inclusion": "Passages that state what the subject is NOT (dogmatic frameworks, uncritical technophilia, a 'mere coder') to sharpen what it IS, including parallel-column tables contrasting three roles' skills/goals.",
+      "exclusion": "Differs from risk_consequence_enumeration, which catalogs multiple negative outcomes or stances on an issue rather than contrasting a subject's identity against alternatives.",
+      "example_indices": [
+        43,
+        52,
+        80,
+        101
+      ]
+    },
+    {
+      "name": "synthesis_integration",
+      "gloss": "Explicitly combining multiple distinct frameworks, traditions, or roles into one new, unified reconciled construct or archetype.",
+      "inclusion": "Statements that a new figure/concept 'bridges,' 'integrates,' or 'reconciles' previously separate domains (technical + philosophical, multiple world philosophies) into a coherent whole.",
+      "exclusion": "Differs from cross_domain_analogical_mapping, which pairs one external concept with one application rather than merging several frameworks into a single new entity.",
+      "example_indices": [
+        40,
+        47,
+        55,
+        76,
+        103
+      ]
+    },
+    {
+      "name": "risk_consequence_enumeration",
+      "gloss": "Systematically cataloging multiple risks, harms, or competing positions on an issue in parallel/list form, mapping the landscape rather than arguing a single thesis.",
+      "inclusion": "Bulleted or listed surveys of societal harms (job loss, privacy erosion, power concentration), technical limitations (opacity/black-box), or the range of stances in a polarized debate.",
+      "exclusion": "Differs from comparative_differentiation, which contrasts a subject's own identity against alternatives, whereas this move surveys external harms or the shape of a debate without self-positioning.",
+      "example_indices": [
+        7,
+        71,
+        13
+      ]
+    },
+    {
+      "name": "mythic_autobiographical_reframing",
+      "gloss": "Reinterpreting personal biographical history through a mythic or literary frame (the Odyssey, exile-and-return) to draw an analytical or diagnostic conclusion about it.",
+      "inclusion": "First-person narrative that explicitly invokes a hero-myth or ritual structure ('every hero returns with a gift') to recast lived experience (illness, religious upbringing, cultural belonging) as an object of analysis.",
+      "exclusion": "Differs from prescriptive_principle_distillation, which extracts a general operating rule from experience, whereas this move produces a diagnostic self-narrative rather than an actionable rule.",
+      "example_indices": [
+        39,
+        45,
+        66,
+        94
+      ]
+    },
+    {
+      "name": "operational_status_reporting",
+      "gloss": "Neutral declarative statements of current infrastructure, hardware, or project state, describing 'what is' without argument or framing it as replacing a prior state.",
+      "inclusion": "Third- or first-person status lines ('Fully operational,' 'Connection stable,' 'SSL certificate issues... resolved') describing the present condition of systems, tools, or logistics.",
+      "exclusion": "Differs from strategic_deprecation_and_supersession, which frames a state change as an explicit abandonment/replacement of a prior plan; this move is a flat present-tense status snapshot.",
+      "example_indices": [
+        41,
+        69,
+        75,
+        79
+      ]
+    },
+    {
+      "name": "prescriptive_principle_distillation",
+      "gloss": "Extracting and stating a general, often non-negotiable operating rule or best-practice principle from accumulated experience or cited authority.",
+      "inclusion": "Bulleted 'key learnings,' style guidance ('use qualifying transitions'), or quoted maxims (Russell's Decalogue) framed as a rule to be followed going forward, independent of any single argument.",
+      "exclusion": "Differs from self_critique_calibration, which is the live application of doubt/testing to one's own current reasoning, whereas this move states a standing rule for future action or writing.",
+      "example_indices": [
+        1,
+        16,
+        70,
+        108
+      ]
+    },
+    {
+      "name": "self_critique_calibration",
+      "gloss": "Actively building in or exhibiting a disposition of doubting, testing, or demanding evidence for claims \u2014 including one's own \u2014 rather than accepting them passively.",
+      "inclusion": "Explicit mechanisms or behavioral patterns of surfacing gaps/contradictions, demanding evidence ('What's the evidence?'), or designing experiments to validate a claim before accepting it.",
+      "exclusion": "Differs from prescriptive_principle_distillation, which yields a general stated rule for future conduct, whereas this move is the ongoing epistemic act of interrogating a specific claim or belief in real time.",
+      "example_indices": [
+        17,
+        22,
+        99
+      ]
+    },
+    {
+      "name": "historical_precedent_citation",
+      "gloss": "Invoking a specific historical figure, work, or event as a legitimizing forerunner or precedent for a claim or archetype being constructed.",
+      "inclusion": "Passages naming a historical person (Bacon, Lovelace) and their documented ideas/actions as evidence that the phenomenon under discussion has deep roots or established lineage.",
+      "exclusion": "Differs from cross_domain_analogical_mapping, which transposes an abstract philosophical/religious concept onto a new domain, whereas this move cites a concrete historical figure/event as ancestry or proof-of-concept.",
+      "example_indices": [
+        57,
+        73,
+        95
+      ]
+    }
+  ]
+}
