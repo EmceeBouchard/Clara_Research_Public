@@ -1,0 +1,4 @@
+# Private corpus — never committed (see root README, sovereignty principle)
+*.jsonl
+_pool/
+clara/moves/**/dev2_labels.jsonl

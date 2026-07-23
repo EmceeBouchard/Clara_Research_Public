@@ -1,0 +1,275 @@
+{
+  "analysis": "cold-start learning curve, REASONING register (S3 facet), exploratory",
+  "pool": "dev2 S3 labels (rz_amax >= 0.195); tr private, gitignored",
+  "tau_S3": 0.195,
+  "no_holdout_contact": true,
+  "no_new_labeling": true,
+  "registry": "none (exploratory)",
+  "seed": 20260719,
+  "sizes": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "draws_per_size": 10,
+  "perm_per_draw": 200,
+  "detection_threshold_z": 5.0,
+  "reasoning": {
+    "K": 11,
+    "target": "none-excluded within-reasoning storyline (consecutive non-none S3 moves)",
+    "full_corpus": {
+      "n_convs": 355,
+      "n_transitions": 3104,
+      "cramers_v": 0.20420372542971046,
+      "perm_z": 86.33520126933625,
+      "offdiag_chi2": 497.64068489918003,
+      "emp_p": 0.000999000999000999
+    },
+    "crossings": {
+      "detection_frac": 0.07965808044666295,
+      "detection_convs": 65,
+      "detection_frac_every_draw": 0.11493668317674649,
+      "detection_convs_every_draw": 94,
+      "stable_frac": 0.5,
+      "stable_convs": 410,
+      "stable_band": "+/-5% of V=0.204",
+      "n_convs_full": 819
+    },
+    "curve": [
+      {
+        "frac": 0.02,
+        "k": 16,
+        "n_convs_med": 7,
+        "n_trans_med": 45,
+        "z_mean": 2.1205629779464417,
+        "z_sd": 1.6385678967226205,
+        "z_min": 0.46675645011178457,
+        "V_mean": 0.45011695431218407,
+        "V_sd": 0.10745106577873664,
+        "go": 0.2
+      },
+      {
+        "frac": 0.05,
+        "k": 41,
+        "n_convs_med": 17,
+        "n_trans_med": 136,
+        "z_mean": 3.4955728294508326,
+        "z_sd": 2.432530628510138,
+        "z_min": 0.2921029502634407,
+        "V_mean": 0.34849069615056266,
+        "V_sd": 0.09934128418477342,
+        "go": 0.3
+      },
+      {
+        "frac": 0.1,
+        "k": 82,
+        "n_convs_med": 35,
+        "n_trans_med": 308,
+        "z_mean": 6.031858300209346,
+        "z_sd": 2.1592464549339816,
+        "z_min": 4.056801714383922,
+        "V_mean": 0.25086022076623576,
+        "V_sd": 0.030088362138366246,
+        "go": 1.0
+      },
+      {
+        "frac": 0.2,
+        "k": 164,
+        "n_convs_med": 68,
+        "n_trans_med": 589,
+        "z_mean": 15.852120773376049,
+        "z_sd": 3.338159073461313,
+        "z_min": 10.371445162699509,
+        "V_mean": 0.23024007964252116,
+        "V_sd": 0.03361670115834365,
+        "go": 1.0
+      },
+      {
+        "frac": 0.35,
+        "k": 287,
+        "n_convs_med": 125,
+        "n_trans_med": 1154,
+        "z_mean": 29.67683595664626,
+        "z_sd": 4.428335125753464,
+        "z_min": 19.129940354361946,
+        "V_mean": 0.2153651760733387,
+        "V_sd": 0.014881617278476823,
+        "go": 1.0
+      },
+      {
+        "frac": 0.5,
+        "k": 410,
+        "n_convs_med": 181,
+        "n_trans_med": 1651,
+        "z_mean": 40.37183049548725,
+        "z_sd": 5.467018799332173,
+        "z_min": 34.1621937609504,
+        "V_mean": 0.2047489670566721,
+        "V_sd": 0.01050006834310227,
+        "go": 1.0
+      },
+      {
+        "frac": 0.75,
+        "k": 614,
+        "n_convs_med": 265,
+        "n_trans_med": 2252,
+        "z_mean": 63.95731046152207,
+        "z_sd": 7.400446682938423,
+        "z_min": 51.2808893443585,
+        "V_mean": 0.211325925072206,
+        "V_sd": 0.008423360315791903,
+        "go": 1.0
+      },
+      {
+        "frac": 1.0,
+        "k": 819,
+        "n_convs_med": 355,
+        "n_trans_med": 3104,
+        "z_mean": 84.7805292177479,
+        "z_sd": 2.6973718148141677,
+        "z_min": 78.81932223027054,
+        "V_mean": 0.2042037254297105,
+        "V_sd": 2.7755575615628914e-17,
+        "go": 1.0
+      }
+    ]
+  },
+  "workflow_dev2": {
+    "K": 13,
+    "target": "consecutive workflow moves (all turns), same dev2 pool",
+    "full_corpus": {
+      "n_convs": 640,
+      "n_transitions": 8252,
+      "cramers_v": 0.16861919399032713,
+      "perm_z": 158.85847363511465,
+      "offdiag_chi2": 1166.1004203671057,
+      "emp_p": 0.000999000999000999
+    },
+    "crossings": {
+      "detection_frac": 0.029143176931208836,
+      "detection_convs": 24,
+      "detection_frac_every_draw": 0.05511216200180051,
+      "detection_convs_every_draw": 45,
+      "stable_frac": 0.75,
+      "stable_convs": 614,
+      "stable_band": "+/-5% of V=0.169",
+      "n_convs_full": 819
+    },
+    "curve": [
+      {
+        "frac": 0.02,
+        "k": 16,
+        "n_convs_med": 13,
+        "n_trans_med": 108,
+        "z_mean": 3.059614301736335,
+        "z_sd": 2.7557366126100313,
+        "z_min": 0.4498672142821328,
+        "V_mean": 0.38237365988831307,
+        "V_sd": 0.09013315323632116,
+        "go": 0.2
+      },
+      {
+        "frac": 0.05,
+        "k": 41,
+        "n_convs_med": 33,
+        "n_trans_med": 362,
+        "z_mean": 9.426282188170171,
+        "z_sd": 3.6728521939525414,
+        "z_min": 4.353985720762846,
+        "V_mean": 0.2422778937747013,
+        "V_sd": 0.050187184096578435,
+        "go": 1.0
+      },
+      {
+        "frac": 0.1,
+        "k": 82,
+        "n_convs_med": 64,
+        "n_trans_med": 849,
+        "z_mean": 15.083178151727992,
+        "z_sd": 4.914000751871846,
+        "z_min": 10.672391504946011,
+        "V_mean": 0.19858564409289514,
+        "V_sd": 0.02185997255356049,
+        "go": 1.0
+      },
+      {
+        "frac": 0.2,
+        "k": 164,
+        "n_convs_med": 127,
+        "n_trans_med": 1638,
+        "z_mean": 32.942547935425,
+        "z_sd": 11.427546626711893,
+        "z_min": 15.307363629295393,
+        "V_mean": 0.18695331835858728,
+        "V_sd": 0.020825767260931063,
+        "go": 1.0
+      },
+      {
+        "frac": 0.35,
+        "k": 287,
+        "n_convs_med": 224,
+        "n_trans_med": 2776,
+        "z_mean": 57.02550114311333,
+        "z_sd": 8.544089725132908,
+        "z_min": 46.82663396410341,
+        "V_mean": 0.1798650802108778,
+        "V_sd": 0.014839806061302644,
+        "go": 1.0
+      },
+      {
+        "frac": 0.5,
+        "k": 410,
+        "n_convs_med": 321,
+        "n_trans_med": 3928,
+        "z_mean": 82.13913916636025,
+        "z_sd": 9.629622511403388,
+        "z_min": 62.22556210232763,
+        "V_mean": 0.17779169541650616,
+        "V_sd": 0.010853735459214574,
+        "go": 1.0
+      },
+      {
+        "frac": 0.75,
+        "k": 614,
+        "n_convs_med": 480,
+        "n_trans_med": 6171,
+        "z_mean": 123.33531667360892,
+        "z_sd": 14.487625167563115,
+        "z_min": 98.30409152697445,
+        "V_mean": 0.17106683205442982,
+        "V_sd": 0.006785549111809215,
+        "go": 1.0
+      },
+      {
+        "frac": 1.0,
+        "k": 819,
+        "n_convs_med": 640,
+        "n_trans_med": 8252,
+        "z_mean": 160.0008845014712,
+        "z_sd": 6.956422352858269,
+        "z_min": 151.26139692940777,
+        "V_mean": 0.16861919399032715,
+        "V_sd": 2.7755575615628914e-17,
+        "go": 1.0
+      }
+    ]
+  },
+  "workflow_published_benchmarks": {
+    "pool": "clara/moves/joint_v1/workflow_ts_labels.jsonl",
+    "n_convs": 843,
+    "n_transitions": 9620,
+    "cramers_v": 0.166,
+    "detection_convs_mean": 34,
+    "detection_frac": 0.031,
+    "detection_convs_every_draw": 119,
+    "detection_frac_every_draw": 0.109,
+    "stable_convs": 383,
+    "stable_frac": 0.35,
+    "stable_band": "+/-5% of V=0.166"
+  }
+}
