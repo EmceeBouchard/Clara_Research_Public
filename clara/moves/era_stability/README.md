@@ -85,8 +85,9 @@ Size-matched: reasoning (0.377) > matched-workflow median (0.289).
 The disagreement is exactly what the null "reasoning's apparent stability is an
 artifact of its sparsity" predicts should *not* happen — but it happens in the
 opposite direction. Reasoning is not *helped* by being sparse; it is *penalized*
-by it. Workflow's raw advantage is a sample-size advantage (it has ~4–17× more
-transitions per era). Once that is removed, reasoning's transition shape is the
+by it. Workflow's raw advantage is a sample-size advantage (it has ~2–5× more
+transitions per era; 5.48× in the primary early era). Once that is removed,
+reasoning's transition shape is the
 more era-invariant of the two. This flip is stable across splits:
 
 | split | raw wf | raw rz | matched-wf median | reasoning ≥ matched median? | reasoning percentile in matched |
