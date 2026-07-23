@@ -216,6 +216,83 @@ def analyze_register(name, tord, arr, K, moves, packets, rng):
     )
 
 
+def plot(out, out_png):
+    """Three-panel deliverable: (a) real-packet vs placebo JSD for both registers,
+    (b) per-packet workflow shift over time vs the placebo band, (c) direction of
+    workflow reshaping (mean per-move delta, after - before)."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import matplotlib.dates as mdates
+    import datetime as _dt
+
+    wf, rz = out["workflow"], out["reasoning_S3"]
+    COL_WF, COL_RZ, COL_PL = "#2c6fbb", "#c0392b", "#8a8f99"
+    wf_real = [r["jsd"] for r in wf["per_date"]]; wf_pl = wf["placebo_jsd"]
+    rz_real = [r["jsd"] for r in rz["per_date"]]; rz_pl = rz["placebo_jsd"]
+    rng = np.random.default_rng(1)
+
+    fig = plt.figure(figsize=(12.6, 4.6))
+    gs = fig.add_gridspec(1, 3, width_ratios=[1.0, 1.35, 1.15], wspace=0.5)
+    axA, axB, axC = (fig.add_subplot(gs[i]) for i in range(3))
+
+    def strip(ax, x, vals, col, jit=0.08):
+        xs = x + rng.uniform(-jit, jit, len(vals))
+        ax.scatter(xs, vals, s=13, color=col, alpha=0.5, lw=0, zorder=3)
+        ax.plot([x - 0.16, x + 0.16], [np.median(vals)] * 2, color=col, lw=2.2, zorder=4)
+
+    # panel a
+    strip(axA, 0, wf_pl, COL_PL); strip(axA, 0.45, wf_real, COL_WF)
+    strip(axA, 1.25, rz_pl, COL_PL); strip(axA, 1.7, rz_real, COL_RZ)
+    axA.set_xticks([0, 0.45, 1.25, 1.7]); axA.set_xticklabels(["placebo", "packet", "placebo", "packet"], fontsize=6)
+    axA.set_ylabel("move-mixture shift, JSD (bits)")
+    axA.set_title("Packets mark sharper shifts —\nin workflow, not reasoning", loc="left")
+    axA.margins(y=0.14); yl = axA.get_ylim()
+    axA.text(0.225, yl[1] * 0.99, "workflow", color=COL_WF, ha="center", va="top", fontsize=7, fontweight="bold")
+    axA.text(1.475, yl[1] * 0.99, "reasoning", color=COL_RZ, ha="center", va="top", fontsize=7, fontweight="bold")
+
+    def brack(ax, x1, x2, y, txt, col):
+        ax.plot([x1, x1, x2, x2], [y, y + 0.002, y + 0.002, y], color=col, lw=0.8)
+        ax.text((x1 + x2) / 2, y + 0.0035, txt, ha="center", va="bottom", fontsize=6, color=col)
+    brack(axA, 0, 0.45, max(max(wf_real), np.percentile(wf_pl, 99)), "p=%.3f" % wf["mannwhitney_p_greater"], COL_WF)
+    brack(axA, 1.25, 1.7, max(max(rz_real), np.percentile(rz_pl, 99)), "p=%.2f n.s." % rz["mannwhitney_p_greater"], COL_RZ)
+
+    # panel b
+    dates = [_dt.date.fromisoformat(r["date"]) for r in wf["per_date"]]
+    jsdv = np.array([r["jsd"] for r in wf["per_date"]])
+    sig = np.array([r["shuffle_p"] < 0.05 for r in wf["per_date"]])
+    plmean = wf["placebo_jsd_mean"]; plsd = float(np.std(wf["placebo_jsd"]))
+    axB.axhspan(plmean - plsd, plmean + plsd, color=COL_PL, alpha=0.15, lw=0)
+    axB.axhline(plmean, color=COL_PL, ls="--", lw=0.9)
+    axB.scatter([d for d, s in zip(dates, sig) if s], jsdv[sig], s=26, color=COL_WF, zorder=4, label="boundary sig (p<.05)")
+    axB.scatter([d for d, s in zip(dates, sig) if not s], jsdv[~sig], s=26, facecolors="none", edgecolors=COL_WF, zorder=4, label="n.s.")
+    axB.text(dates[0], plmean + plsd, " placebo mean ±1 sd", color=COL_PL, va="bottom", ha="left", fontsize=6)
+    axB.set_ylabel("workflow move-mixture shift (JSD)")
+    axB.set_title("Per-packet workflow shift over time\n(%d/%d dates: sharp boundary)" % (wf["n_dates_shuffle_sig"], wf["n_dates"]), loc="left")
+    axB.legend(loc="upper right", frameon=False, fontsize=6, handletextpad=0.3)
+    axB.xaxis.set_major_formatter(mdates.DateFormatter("%b %y"))
+    for lab in axB.get_xticklabels():
+        lab.set_rotation(30); lab.set_ha("right"); lab.set_fontsize(6)
+
+    # panel c
+    pm = sorted(wf["per_move"], key=lambda m: m["mean_delta"])
+    names = [m["move"].replace("_", " ") for m in pm]
+    delt = [m["mean_delta"] for m in pm]
+    cols = [COL_WF if d > 0 else COL_PL for d in delt]
+    y = np.arange(len(names))
+    axC.barh(y, delt, color=cols, alpha=0.85); axC.axvline(0, color="k", lw=0.7)
+    axC.set_yticks(y); axC.set_yticklabels(names, fontsize=5.5)
+    axC.set_xlabel("mean Δ proportion (after − before)")
+    axC.set_title("Direction of workflow reshaping\n(heterogeneous; none survives BH)", loc="left")
+    axC.margins(x=0.2)
+
+    for ax, L in ((axA, "a"), (axB, "b"), (axC, "c")):
+        ax.text(-0.02, 1.06, L, transform=ax.transAxes, fontsize=12, fontweight="bold", va="bottom", ha="right")
+    fig.subplots_adjust(left=0.06, right=0.985, top=0.86, bottom=0.17)
+    fig.savefig(out_png, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     turns, tord, wf_arr, rz_arr, WF, RZ, packets = load()
     print(f"conv turns {len(turns)} | packets {len(packets)} | "
@@ -253,7 +330,8 @@ def main():
             w.writerow([r["date"], r["n_packets"], r["n_before"], r["n_after"],
                         round(wr["jsd"], 4), round(wr["shuffle_z"], 2), round(wr["placebo_z"], 2),
                         round(r["jsd"], 4), round(r["shuffle_z"], 2), round(r["placebo_z"], 2)])
-    print("\nwrote results + curve csv")
+    plot(out, "clara/moves/cross_register_longitudinal/cross_register_figure.png")
+    print("\nwrote results + curve csv + figure")
     return out
 
 
