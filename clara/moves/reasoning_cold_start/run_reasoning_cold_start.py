@@ -175,6 +175,70 @@ def crossings(curve, V_full):
     )
 
 
+def plot(results, out_png):
+    """Two-panel deliverable: (a) detection z vs conversations drawn,
+    (b) Cramer's V stabilization vs conversations drawn. Reasoning (S3) vs the
+    matched-pool workflow curve, with the published workflow benchmarks marked."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.ticker import FixedLocator, NullLocator, FuncFormatter
+
+    rz = results["reasoning"]; wf = results["workflow_dev2"]
+    rzc, wfc = rz["curve"], wf["curve"]
+    rzcr, wfcr = rz["crossings"], wf["crossings"]
+    COL_RZ, COL_WF, GREY = "#c0392b", "#2c6fbb", "#8a8f99"
+
+    def A(cv, k): return np.array([c[k] for c in cv])
+    rz_k, wf_k = A(rzc, "k"), A(wfc, "k")
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.8, 4.5))
+
+    def clean_xlog(ax, ticks=(20, 50, 100, 200, 500)):
+        ax.xaxis.set_major_locator(FixedLocator(ticks))
+        ax.xaxis.set_minor_locator(NullLocator())
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{int(v)}"))
+
+    # panel a — detection
+    ax1.fill_between(rz_k, A(rzc, "z_min"), A(rzc, "z_mean") + A(rzc, "z_sd"), color=COL_RZ, alpha=0.12, lw=0)
+    ax1.fill_between(wf_k, A(wfc, "z_min"), A(wfc, "z_mean") + A(wfc, "z_sd"), color=COL_WF, alpha=0.10, lw=0)
+    ax1.plot(rz_k, A(rzc, "z_mean"), "-o", color=COL_RZ, ms=5, label="reasoning (S3)")
+    ax1.plot(wf_k, A(wfc, "z_mean"), "-s", color=COL_WF, ms=4, label="workflow (same pool)")
+    ax1.axhline(DETECT_Z, ls="--", color=GREY, lw=1)
+    ax1.text(rz_k.max() * 0.98, DETECT_Z * 0.72, "detection  z = 5", color=GREY, ha="right", va="top", fontsize=7)
+    for cr, col in [(rzcr, COL_RZ), (wfcr, COL_WF)]:
+        if cr["detection_convs"]:
+            ax1.plot([cr["detection_convs"]], [DETECT_Z], "v", color=col, ms=7, zorder=6)
+    for xb in (34, 119):
+        ax1.axvline(xb, color=GREY, ls=":", lw=0.7, alpha=0.55)
+        ax1.text(xb, 1.6, f"pub {xb}", color=GREY, fontsize=6.5, ha="center", va="top", rotation=90)
+    ax1.set_xscale("log"); ax1.set_yscale("log"); clean_xlog(ax1)
+    ax1.set_xlabel("corpus size (conversations drawn)"); ax1.set_ylabel("permutation z")
+    ax1.set_title("Detection: reasoning grammar needs more conversations", loc="left")
+    ax1.legend(loc="lower right", frameon=False, fontsize=7)
+
+    # panel b — stabilization
+    ax2.axhspan(0.95 * rz["full_corpus"]["cramers_v"], 1.05 * rz["full_corpus"]["cramers_v"], color=COL_RZ, alpha=0.10, lw=0)
+    ax2.axhspan(0.95 * wf["full_corpus"]["cramers_v"], 1.05 * wf["full_corpus"]["cramers_v"], color=COL_WF, alpha=0.08, lw=0)
+    ax2.plot(rz_k, A(rzc, "V_mean"), "-o", color=COL_RZ, ms=5, label="reasoning V→%.3f" % rz["full_corpus"]["cramers_v"])
+    ax2.plot(wf_k, A(wfc, "V_mean"), "-s", color=COL_WF, ms=4, label="workflow V→%.3f" % wf["full_corpus"]["cramers_v"])
+    ax2.axhline(rz["full_corpus"]["cramers_v"], ls=":", color=COL_RZ, lw=1)
+    ax2.axhline(wf["full_corpus"]["cramers_v"], ls=":", color=COL_WF, lw=1)
+    for cr, col, yv in [(rzcr, COL_RZ, rz["full_corpus"]["cramers_v"]), (wfcr, COL_WF, wf["full_corpus"]["cramers_v"])]:
+        if cr["stable_convs"]:
+            ax2.plot([cr["stable_convs"]], [yv], "v", color=col, ms=7, zorder=6)
+    ax2.axvline(383, color=GREY, ls=":", lw=0.7, alpha=0.55)
+    ax2.text(383, A(rzc, "V_mean").max() * 0.99, "pub 383", color=GREY, fontsize=6.5, ha="center", va="top", rotation=90)
+    ax2.set_xscale("log"); clean_xlog(ax2)
+    ax2.set_xlabel("corpus size (conversations drawn)"); ax2.set_ylabel("Cramér's V")
+    ax2.set_title("Effect size: inflated at small n, then settles", loc="left")
+    ax2.legend(loc="upper right", frameon=False, fontsize=7)
+
+    fig.tight_layout()
+    fig.savefig(out_png, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     rz_seqs, wf_seqs, Krz, Kwf = load(POOL)
     print(f"pool: {POOL}  |  reasoning moves K={Krz}  workflow moves K={Kwf}")
@@ -222,6 +286,7 @@ def main():
     )
     Path("clara/moves/reasoning_cold_start/reasoning_cold_start_results.json").write_text(
         json.dumps(results, indent=2))
+    plot(results, "clara/moves/reasoning_cold_start/reasoning_cold_start_curves.png")
     print("\nREASONING crossings:", json.dumps(rz_cross, indent=2))
     print("WORKFLOW(dev2) crossings:", json.dumps(wf_cross, indent=2))
     return results
