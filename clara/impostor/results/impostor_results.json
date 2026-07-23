@@ -1,0 +1,300 @@
+{
+ "design": "EXPLORATORY grammar-level impostor-detection feasibility; dev-pool labels only; no sealed/hold-out data used",
+ "question": "Can the measured workflow-move grammar distinguish the subject's turn-streams from not-the-subject?",
+ "detector": {
+  "statistic": "sliding-window mean log-likelihood ratio per move-transition: mean_t[ logP_subj(m_t|m_{t-1}) - logP_ref(m_t|m_{t-1}) ]",
+  "subject_model": "subject 13-move first-order transition matrix, add-0.5 smoothed, leave-one-conversation-out for positives",
+  "primary_reference": "pooled reference matrix = synthetic-persona background grammar (first-order), fixed",
+  "windows_turns": [
+   5,
+   10,
+   20,
+   40
+  ]
+ },
+ "labeler_reconstruction": {
+  "method": "prototype (public taxonomy_v0 gloss+inclusion+exclusion, text-embedding) blended with class centroid of 686 published (text,label) example pairs; nearest-cosine over all-MiniLM-L6-v2 ONNX",
+  "blend_alpha_text_weight": 0.2,
+  "loo_agreement_with_published_labels": 0.598,
+  "marginal_total_variation_distance": 0.106,
+  "caveat": "original prototype bundle is sealed with the corpus; this is a faithful reconstruction, not the identical labeler. 60% per-turn agreement / TVD 0.106 bounds label-noise contribution."
+ },
+ "negative_sources": {
+  "a_role_leak": {
+   "leaked_turns_total": 18,
+   "in_dev_pool": 14,
+   "host_conversations": 6,
+   "note": "real contamination; 4 leaked turns fall in conversations absent from dev pool (hold-out / filtered) and are excluded; genuine but tiny (n<=145 windows)"
+  },
+  "b_synthetic": {
+   "conversations": 40,
+   "by_style": {
+    "terse_operator": 13,
+    "verbose_academic": 13,
+    "casual_chatter": 14
+   },
+   "turns": 2071,
+   "note": "LLM-persona STAND-IN for not-the-subject; run through the SAME labeler so comparison is grammar-vs-grammar"
+  },
+  "c_shuffle": {
+   "note": "subject moves, order destroyed within conversation; degenerate order-only control"
+  }
+ },
+ "results_primary": {
+  "5": {
+   "a_leak": {
+    "auc": 0.56,
+    "ci": [
+     0.488,
+     0.634
+    ],
+    "n_neg": 45
+   },
+   "b_synth": {
+    "auc": 0.868,
+    "ci": [
+     0.859,
+     0.876
+    ],
+    "n_neg": 1911
+   },
+   "c_shuffle": {
+    "auc": 0.5,
+    "ci": [
+     0.491,
+     0.51
+    ],
+    "n_neg": 6666
+   },
+   "n_pos": 6666
+  },
+  "10": {
+   "a_leak": {
+    "auc": 0.608,
+    "ci": [
+     0.55,
+     0.665
+    ],
+    "n_neg": 65
+   },
+   "b_synth": {
+    "auc": 0.943,
+    "ci": [
+     0.937,
+     0.948
+    ],
+    "n_neg": 1711
+   },
+   "c_shuffle": {
+    "auc": 0.53,
+    "ci": [
+     0.519,
+     0.541
+    ],
+    "n_neg": 5250
+   },
+   "n_pos": 5250
+  },
+  "20": {
+   "a_leak": {
+    "auc": 0.63,
+    "ci": [
+     0.578,
+     0.682
+    ],
+    "n_neg": 96
+   },
+   "b_synth": {
+    "auc": 0.982,
+    "ci": [
+     0.979,
+     0.984
+    ],
+    "n_neg": 1311
+   },
+   "c_shuffle": {
+    "auc": 0.533,
+    "ci": [
+     0.52,
+     0.545
+    ],
+    "n_neg": 3944
+   },
+   "n_pos": 3944
+  },
+  "40": {
+   "a_leak": {
+    "auc": 0.587,
+    "ci": [
+     0.549,
+     0.626
+    ],
+    "n_neg": 145
+   },
+   "b_synth": {
+    "auc": 0.998,
+    "ci": [
+     0.997,
+     0.998
+    ],
+    "n_neg": 511
+   },
+   "c_shuffle": {
+    "auc": 0.524,
+    "ci": [
+     0.509,
+     0.539
+    ],
+    "n_neg": 2851
+   },
+   "n_pos": 2851
+  }
+ },
+ "results_order_isolation_diagnostic": {
+  "5": {
+   "a_leak": {
+    "auc": 0.574,
+    "ci": [
+     0.492,
+     0.653
+    ],
+    "n_neg": 45
+   },
+   "b_synth": {
+    "auc": 0.387,
+    "ci": [
+     0.373,
+     0.403
+    ],
+    "n_neg": 1911
+   },
+   "c_shuffle": {
+    "auc": 0.609,
+    "ci": [
+     0.599,
+     0.618
+    ],
+    "n_neg": 6666
+   },
+   "n_pos": 6666
+  },
+  "10": {
+   "a_leak": {
+    "auc": 0.643,
+    "ci": [
+     0.571,
+     0.711
+    ],
+    "n_neg": 65
+   },
+   "b_synth": {
+    "auc": 0.342,
+    "ci": [
+     0.326,
+     0.357
+    ],
+    "n_neg": 1711
+   },
+   "c_shuffle": {
+    "auc": 0.684,
+    "ci": [
+     0.674,
+     0.694
+    ],
+    "n_neg": 5250
+   },
+   "n_pos": 5250
+  },
+  "20": {
+   "a_leak": {
+    "auc": 0.693,
+    "ci": [
+     0.643,
+     0.742
+    ],
+    "n_neg": 96
+   },
+   "b_synth": {
+    "auc": 0.295,
+    "ci": [
+     0.278,
+     0.312
+    ],
+    "n_neg": 1311
+   },
+   "c_shuffle": {
+    "auc": 0.751,
+    "ci": [
+     0.74,
+     0.762
+    ],
+    "n_neg": 3944
+   },
+   "n_pos": 3944
+  },
+  "40": {
+   "a_leak": {
+    "auc": 0.677,
+    "ci": [
+     0.636,
+     0.717
+    ],
+    "n_neg": 145
+   },
+   "b_synth": {
+    "auc": 0.227,
+    "ci": [
+     0.205,
+     0.251
+    ],
+    "n_neg": 511
+   },
+   "c_shuffle": {
+    "auc": 0.877,
+    "ci": [
+     0.868,
+     0.886
+    ],
+    "n_neg": 2851
+   },
+   "n_pos": 2851
+  }
+ },
+ "min_window": {
+  "primary": {
+   "a_leak": {
+    "min_W_auc0.90": null,
+    "min_W_auc0.95": null
+   },
+   "b_synth": {
+    "min_W_auc0.90": 10,
+    "min_W_auc0.95": 20
+   },
+   "c_shuffle": {
+    "min_W_auc0.90": null,
+    "min_W_auc0.95": null
+   }
+  },
+  "order_diag": {
+   "a_leak": {
+    "min_W_auc0.90": null,
+    "min_W_auc0.95": null
+   },
+   "b_synth": {
+    "min_W_auc0.90": null,
+    "min_W_auc0.95": null
+   },
+   "c_shuffle": {
+    "min_W_auc0.90": null,
+    "min_W_auc0.95": null
+   }
+  }
+ },
+ "seed": 20260723,
+ "smoothing_alpha": 0.5,
+ "subject_baseline": {
+  "n_conversations": 640,
+  "n_transitions": 8252,
+  "n_dev_turns": 9071
+ }
+}

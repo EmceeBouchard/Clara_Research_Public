@@ -1,0 +1,128 @@
+[
+ {
+  "conversation_id": "oai_raw_67808f30",
+  "turn_index": 6,
+  "class": "user_framed_assistant_paste",
+  "move": "venting_frustration",
+  "confidence": 0.81
+ },
+ {
+  "conversation_id": "oai_raw_68869e23",
+  "turn_index": 111,
+  "class": "user_framed_assistant_paste",
+  "move": "correcting_the_assistant",
+  "confidence": 0.689
+ },
+ {
+  "conversation_id": "oai_raw_68869e23",
+  "turn_index": 119,
+  "class": "user_framed_assistant_paste",
+  "move": "troubleshooting_diagnostic",
+  "confidence": 0.577
+ },
+ {
+  "conversation_id": "oai_raw_68869e23",
+  "turn_index": 125,
+  "class": "user_framed_assistant_paste",
+  "move": "venting_frustration",
+  "confidence": 0.682
+ },
+ {
+  "conversation_id": "oai_raw_68869e23",
+  "turn_index": 127,
+  "class": "pure_assistant_output",
+  "move": "grounding_in_current_events",
+  "confidence": 0.582
+ },
+ {
+  "conversation_id": "oai_raw_68869e23",
+  "turn_index": 131,
+  "class": "user_framed_assistant_paste",
+  "move": "venting_frustration",
+  "confidence": 0.736
+ },
+ {
+  "conversation_id": "oai_raw_68884214",
+  "turn_index": 18,
+  "class": "pure_assistant_output",
+  "move": "autobiographical_disclosure",
+  "confidence": 0.72
+ },
+ {
+  "conversation_id": "oai_raw_68884214",
+  "turn_index": 32,
+  "class": "pure_assistant_output",
+  "move": "venting_frustration",
+  "confidence": 0.699
+ },
+ {
+  "conversation_id": "oai_raw_68884214",
+  "turn_index": 34,
+  "class": "pure_assistant_output",
+  "move": "grounding_in_current_events",
+  "confidence": 0.582
+ },
+ {
+  "conversation_id": "oai_raw_68884830",
+  "turn_index": 2,
+  "class": "pure_assistant_output",
+  "move": "grounding_in_current_events",
+  "confidence": 0.636
+ },
+ {
+  "conversation_id": "oai_raw_68884830",
+  "turn_index": 3,
+  "class": "pure_assistant_output",
+  "move": "grounding_in_current_events",
+  "confidence": 0.636
+ },
+ {
+  "conversation_id": "oai_raw_688a50ee",
+  "turn_index": 0,
+  "class": "pure_assistant_output",
+  "move": "persona_context_configuration",
+  "confidence": 0.706
+ },
+ {
+  "conversation_id": "claude_6bc2e099",
+  "turn_index": 12,
+  "class": "user_framed_assistant_paste",
+  "move": "grounding_in_current_events",
+  "confidence": 0.665
+ },
+ {
+  "conversation_id": "claude_6bc2e099",
+  "turn_index": 16,
+  "class": "user_framed_assistant_paste",
+  "move": "grounding_in_current_events",
+  "confidence": 0.668
+ },
+ {
+  "conversation_id": "claude_6bc2e099",
+  "turn_index": 20,
+  "class": "user_framed_assistant_paste",
+  "move": "persona_context_configuration",
+  "confidence": 0.72
+ },
+ {
+  "conversation_id": "claude_6bc2e099",
+  "turn_index": 458,
+  "class": "user_framed_assistant_paste",
+  "move": "probing_ai_capability_limits",
+  "confidence": 0.712
+ },
+ {
+  "conversation_id": "claude_91249839",
+  "turn_index": 607,
+  "class": "user_framed_assistant_paste",
+  "move": "probing_ai_capability_limits",
+  "confidence": 0.735
+ },
+ {
+  "conversation_id": "oai_raw_68ac9b90",
+  "turn_index": 35,
+  "class": "pure_assistant_output",
+  "move": "scope_reassessment",
+  "confidence": 0.579
+ }
+]
